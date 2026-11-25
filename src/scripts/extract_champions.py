@@ -3,7 +3,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 src = (BASE_DIR / "../data/wiki/ChampionData.lua").read_text(encoding="utf-8")
-FIELDS = {"id", "apiname", "herotype", "resource", "rangetype", "date", "client_positions", "adaptivetype"}
+FIELDS = {"id", "name", "herotype", "resource", "rangetype", "date", "client_positions", "adaptivetype"}
 n, i = len(src), 0
 
 def skip_ws():
@@ -53,12 +53,16 @@ while i < n:
     skip_ws()
     if i >= n or src[i] == "}": break
     if src[i] == "[":
-        i += 1; parse_val(); i = src.find("]", i) + 1; skip_ws()
+        i += 1
+        champ_key = parse_val()
+        i = src.find("]", i) + 1
+        skip_ws()
         if i < n and src[i] == "=": i += 1
         skip_ws()
         if i < n and src[i] == "{":
             i += 1
             entry = {k: ([] if k == "client_positions" else None) for k in FIELDS}
+            entry["name"] = champ_key
             while i < n:
                 skip_ws()
                 if i >= n or src[i] == "}":
@@ -68,13 +72,16 @@ while i < n:
                     i += 1; key = parse_val(); i = src.find("]", i) + 1; skip_ws()
                     if i < n and src[i] == "=": i += 1
                     val = parse_val()
-                    if key in FIELDS:
+                    if key in FIELDS and key != "name":
                         entry[key] = (val if isinstance(val, list) else ([val] if val else [])) if key == "client_positions" else val
                 else: i += 1
-            champs.append(entry)
+
+            # Keep only entries whose id is a whole number (int, not bool or float)
+            if isinstance(entry["id"], int) and not isinstance(entry["id"], bool):
+                champs.append(entry)
     else: i += 1
 
-champs.sort(key=lambda c: c["id"] if isinstance(c["id"], int) else 0)
+champs.sort(key=lambda c: c["id"])
 out_path = BASE_DIR / "../data/wiki/champions.json"
 out_path.write_text(json.dumps(champs, indent=2, ensure_ascii=False), encoding="utf-8")
 print(f"Saved {len(champs)} champions to {out_path}")

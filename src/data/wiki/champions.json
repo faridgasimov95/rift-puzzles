@@ -1,2133 +1,1732 @@
 [
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2014-08-14",
-    "resource": "Rage",
-    "apiname": "GnarBig",
-    "herotype": "Fighter",
-    "adaptivetype": "Physical",
-    "id": 150.2
-  },
-  {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2016-08-10",
-    "resource": "Courage",
-    "apiname": "Kled",
-    "herotype": "Fighter",
-    "adaptivetype": "Physical",
-    "id": 240.1
-  },
-  {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-02-21",
     "resource": "Mana",
-    "apiname": "Annie",
-    "herotype": "Mage",
+    "date": "2009-02-21",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 1
+    "name": "Annie",
+    "herotype": "Mage",
+    "id": 1,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2010-06-09",
-    "resource": "Mana",
-    "apiname": "Olaf",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 2
+    "name": "Olaf",
+    "herotype": "Fighter",
+    "id": 2,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2010-08-10",
-    "resource": "Mana",
-    "apiname": "Galio",
-    "herotype": "Tank",
-    "adaptivetype": "Magic",
-    "id": 3
-  },
-  {
-    "client_positions": [
-      "Middle",
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-02-21",
-    "resource": "Mana",
-    "apiname": "TwistedFate",
-    "herotype": "Mage",
-    "adaptivetype": "Magic",
-    "id": 4
-  },
-  {
-    "client_positions": [
-      "Jungle"
-    ],
     "rangetype": "Melee",
+    "adaptivetype": "Magic",
+    "name": "Galio",
+    "herotype": "Tank",
+    "id": 3,
+    "client_positions": ["Middle"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2009-02-21",
+    "rangetype": "Ranged",
+    "adaptivetype": "Magic",
+    "name": "Twisted Fate",
+    "herotype": "Mage",
+    "id": 4,
+    "client_positions": ["Middle", "Bottom"]
+  },
+  {
+    "resource": "Mana",
     "date": "2010-07-13",
-    "resource": "Mana",
-    "apiname": "XinZhao",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 5
+    "name": "Xin Zhao",
+    "herotype": "Fighter",
+    "id": 5,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2010-08-24",
-    "resource": "Mana",
-    "apiname": "Urgot",
-    "herotype": "Fighter",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 6
+    "name": "Urgot",
+    "herotype": "Fighter",
+    "id": 6,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2010-11-02",
-    "resource": "Mana",
-    "apiname": "Leblanc",
-    "herotype": "Assassin",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 7
+    "name": "LeBlanc",
+    "herotype": "Assassin",
+    "id": 7,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
-    "date": "2010-07-27",
     "resource": "Crimson Rush",
-    "apiname": "Vladimir",
-    "herotype": "Mage",
-    "adaptivetype": "Magic",
-    "id": 8
-  },
-  {
-    "client_positions": [
-      "Jungle"
-    ],
+    "date": "2010-07-27",
     "rangetype": "Ranged",
-    "date": "2009-02-21",
-    "resource": "Mana",
-    "apiname": "Fiddlesticks",
-    "herotype": "Mage",
     "adaptivetype": "Magic",
-    "id": 9
+    "name": "Vladimir",
+    "herotype": "Mage",
+    "id": 8,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2009-02-21",
     "resource": "Mana",
-    "apiname": "Kayle",
-    "herotype": "Marksman",
+    "date": "2009-02-21",
+    "rangetype": "Ranged",
+    "adaptivetype": "Magic",
+    "name": "Fiddlesticks",
+    "herotype": "Mage",
+    "id": 9,
+    "client_positions": ["Jungle"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2009-02-21",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 10
+    "name": "Kayle",
+    "herotype": "Marksman",
+    "id": 10,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2009-02-21",
     "resource": "Mana",
-    "apiname": "MasterYi",
+    "date": "2009-02-21",
+    "rangetype": "Melee",
+    "adaptivetype": "Physical",
+    "name": "Master Yi",
     "herotype": "Fighter",
-    "adaptivetype": "Physical",
-    "id": 11
+    "id": 11,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
+    "resource": "Mana",
+    "date": "2009-02-21",
     "rangetype": "Melee",
-    "date": "2009-02-21",
-    "resource": "Mana",
-    "apiname": "Alistar",
-    "herotype": "Tank",
     "adaptivetype": "Magic",
-    "id": 12
+    "name": "Alistar",
+    "herotype": "Tank",
+    "id": 12,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-02-21",
     "resource": "Mana",
-    "apiname": "Ryze",
+    "date": "2009-02-21",
+    "rangetype": "Ranged",
+    "adaptivetype": "Magic",
+    "name": "Ryze",
     "herotype": "Mage",
-    "adaptivetype": "Magic",
-    "id": 13
+    "id": 13,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
+    "resource": "Mana",
+    "date": "2009-02-21",
     "rangetype": "Melee",
-    "date": "2009-02-21",
-    "resource": "Mana",
-    "apiname": "Sion",
+    "adaptivetype": "Physical",
+    "name": "Sion",
     "herotype": "Tank",
-    "adaptivetype": "Physical",
-    "id": 14
+    "id": 14,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-02-21",
     "resource": "Mana",
-    "apiname": "Sivir",
+    "date": "2009-02-21",
+    "rangetype": "Ranged",
+    "adaptivetype": "Physical",
+    "name": "Sivir",
     "herotype": "Marksman",
-    "adaptivetype": "Physical",
-    "id": 15
+    "id": 15,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-02-21",
     "resource": "Mana",
-    "apiname": "Soraka",
+    "date": "2009-02-21",
+    "rangetype": "Ranged",
+    "adaptivetype": "Magic",
+    "name": "Soraka",
     "herotype": "Support",
-    "adaptivetype": "Magic",
-    "id": 16
+    "id": 16,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-02-21",
     "resource": "Mana",
-    "apiname": "Teemo",
-    "herotype": "Marksman",
+    "date": "2009-02-21",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 17
+    "name": "Teemo",
+    "herotype": "Marksman",
+    "id": 17,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-02-21",
     "resource": "Mana",
-    "apiname": "Tristana",
-    "herotype": "Marksman",
+    "date": "2009-02-21",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 18
+    "name": "Tristana",
+    "herotype": "Marksman",
+    "id": 18,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2009-02-21",
     "resource": "Mana",
-    "apiname": "Warwick",
+    "date": "2009-02-21",
+    "rangetype": "Melee",
+    "adaptivetype": "Physical",
+    "name": "Warwick",
     "herotype": "Fighter",
-    "adaptivetype": "Physical",
-    "id": 19
+    "id": 19,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2009-02-21",
     "resource": "Mana",
-    "apiname": "Nunu",
-    "herotype": "Tank",
+    "date": "2009-02-21",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 20
+    "name": "Nunu & Willump",
+    "herotype": "Tank",
+    "id": 20,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2010-09-08",
-    "resource": "Mana",
-    "apiname": "MissFortune",
-    "herotype": "Marksman",
-    "adaptivetype": "Physical",
-    "id": 21
-  },
-  {
-    "client_positions": [
-      "Bottom",
-      "Support"
-    ],
     "rangetype": "Ranged",
-    "date": "2009-02-21",
-    "resource": "Mana",
-    "apiname": "Ashe",
-    "herotype": "Marksman",
     "adaptivetype": "Physical",
-    "id": 22
+    "name": "Miss Fortune",
+    "herotype": "Marksman",
+    "id": 21,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2009-05-01",
+    "resource": "Mana",
+    "date": "2009-02-21",
+    "rangetype": "Ranged",
+    "adaptivetype": "Physical",
+    "name": "Ashe",
+    "herotype": "Marksman",
+    "id": 22,
+    "client_positions": ["Bottom", "Support"]
+  },
+  {
     "resource": "Fury",
-    "apiname": "Tryndamere",
-    "herotype": "Fighter",
-    "adaptivetype": "Physical",
-    "id": 23
-  },
-  {
-    "client_positions": [
-      "Top",
-      "Jungle"
-    ],
+    "date": "2009-05-01",
     "rangetype": "Melee",
-    "date": "2009-02-21",
-    "resource": "Mana",
-    "apiname": "Jax",
-    "herotype": "Fighter",
     "adaptivetype": "Physical",
-    "id": 24
+    "name": "Tryndamere",
+    "herotype": "Fighter",
+    "id": 23,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Support",
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2009-02-21",
-    "resource": "Mana",
-    "apiname": "Morgana",
-    "herotype": "Support",
-    "adaptivetype": "Magic",
-    "id": 25
-  },
-  {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-04-18",
-    "resource": "Mana",
-    "apiname": "Zilean",
-    "herotype": "Support",
-    "adaptivetype": "Magic",
-    "id": 26
-  },
-  {
-    "client_positions": [
-      "Top"
-    ],
     "rangetype": "Melee",
-    "date": "2009-04-18",
+    "adaptivetype": "Physical",
+    "name": "Jax",
+    "herotype": "Fighter",
+    "id": 24,
+    "client_positions": ["Top", "Jungle"]
+  },
+  {
     "resource": "Mana",
-    "apiname": "Singed",
+    "date": "2009-02-21",
+    "rangetype": "Ranged",
+    "adaptivetype": "Magic",
+    "name": "Morgana",
+    "herotype": "Support",
+    "id": 25,
+    "client_positions": ["Support", "Middle"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2009-04-18",
+    "rangetype": "Ranged",
+    "adaptivetype": "Magic",
+    "name": "Zilean",
+    "herotype": "Support",
+    "id": 26,
+    "client_positions": ["Support"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2009-04-18",
+    "rangetype": "Melee",
+    "adaptivetype": "Magic",
+    "name": "Singed",
     "herotype": "Tank",
-    "adaptivetype": "Magic",
-    "id": 27
+    "id": 27,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
+    "resource": "Mana",
+    "date": "2009-05-01",
     "rangetype": "Melee",
-    "date": "2009-05-01",
-    "resource": "Mana",
-    "apiname": "Evelynn",
-    "herotype": "Assassin",
     "adaptivetype": "Magic",
-    "id": 28
+    "name": "Evelynn",
+    "herotype": "Assassin",
+    "id": 28,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-05-01",
     "resource": "Mana",
-    "apiname": "Twitch",
-    "herotype": "Marksman",
+    "date": "2009-05-01",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 29
+    "name": "Twitch",
+    "herotype": "Marksman",
+    "id": 29,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2009-06-12",
-    "resource": "Mana",
-    "apiname": "Karthus",
-    "herotype": "Mage",
-    "adaptivetype": "Magic",
-    "id": 30
-  },
-  {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2009-06-26",
-    "resource": "Mana",
-    "apiname": "Chogath",
-    "herotype": "Tank",
-    "adaptivetype": "Magic",
-    "id": 31
-  },
-  {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2009-06-26",
-    "resource": "Mana",
-    "apiname": "Amumu",
-    "herotype": "Tank",
-    "adaptivetype": "Magic",
-    "id": 32
-  },
-  {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2009-07-10",
-    "resource": "Mana",
-    "apiname": "Rammus",
-    "herotype": "Tank",
-    "adaptivetype": "Physical",
-    "id": 33
-  },
-  {
-    "client_positions": [
-      "Middle"
-    ],
     "rangetype": "Ranged",
-    "date": "2009-07-10",
-    "resource": "Mana",
-    "apiname": "Anivia",
-    "herotype": "Mage",
     "adaptivetype": "Magic",
-    "id": 34
+    "name": "Karthus",
+    "herotype": "Mage",
+    "id": 30,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
+    "resource": "Mana",
+    "date": "2009-06-26",
     "rangetype": "Melee",
+    "adaptivetype": "Magic",
+    "name": "Cho'Gath",
+    "herotype": "Tank",
+    "id": 31,
+    "client_positions": ["Top"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2009-06-26",
+    "rangetype": "Melee",
+    "adaptivetype": "Magic",
+    "name": "Amumu",
+    "herotype": "Tank",
+    "id": 32,
+    "client_positions": ["Jungle"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2009-07-10",
+    "rangetype": "Melee",
+    "adaptivetype": "Physical",
+    "name": "Rammus",
+    "herotype": "Tank",
+    "id": 33,
+    "client_positions": ["Jungle"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2009-07-10",
+    "rangetype": "Ranged",
+    "adaptivetype": "Magic",
+    "name": "Anivia",
+    "herotype": "Mage",
+    "id": 34,
+    "client_positions": ["Middle"]
+  },
+  {
+    "resource": "Mana",
     "date": "2009-10-10",
-    "resource": "Mana",
-    "apiname": "Shaco",
-    "herotype": "Assassin",
-    "adaptivetype": "Physical",
-    "id": 35
-  },
-  {
-    "client_positions": [
-      "Top",
-      "Jungle"
-    ],
     "rangetype": "Melee",
-    "date": "2009-09-02",
-    "resource": "Health",
-    "apiname": "DrMundo",
-    "herotype": "Tank",
     "adaptivetype": "Physical",
-    "id": 36
+    "name": "Shaco",
+    "herotype": "Assassin",
+    "id": 35,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Health",
+    "date": "2009-09-02",
+    "rangetype": "Melee",
+    "adaptivetype": "Physical",
+    "name": "Dr. Mundo",
+    "herotype": "Tank",
+    "id": 36,
+    "client_positions": ["Top", "Jungle"]
+  },
+  {
+    "resource": "Mana",
     "date": "2010-09-21",
-    "resource": "Mana",
-    "apiname": "Sona",
-    "herotype": "Support",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 37
+    "name": "Sona",
+    "herotype": "Support",
+    "id": 37,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2009-08-07",
-    "resource": "Mana",
-    "apiname": "Kassadin",
-    "herotype": "Assassin",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 38
+    "name": "Kassadin",
+    "herotype": "Assassin",
+    "id": 38,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Top",
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2010-11-16",
-    "resource": "Mana",
-    "apiname": "Irelia",
-    "herotype": "Fighter",
-    "adaptivetype": "Physical",
-    "id": 39
-  },
-  {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-09-02",
-    "resource": "Mana",
-    "apiname": "Janna",
-    "herotype": "Support",
-    "adaptivetype": "Magic",
-    "id": 40
-  },
-  {
-    "client_positions": [
-      "Top"
-    ],
     "rangetype": "Melee",
-    "date": "2009-08-19",
-    "resource": "Mana",
-    "apiname": "Gangplank",
+    "adaptivetype": "Physical",
+    "name": "Irelia",
     "herotype": "Fighter",
-    "adaptivetype": "Physical",
-    "id": 41
+    "id": 39,
+    "client_positions": ["Top", "Middle"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
-    "date": "2009-09-19",
     "resource": "Mana",
-    "apiname": "Corki",
-    "herotype": "Marksman",
-    "adaptivetype": "Physical",
-    "id": 42
+    "date": "2009-09-02",
+    "rangetype": "Ranged",
+    "adaptivetype": "Magic",
+    "name": "Janna",
+    "herotype": "Support",
+    "id": 40,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Middle",
-      "Support"
-    ],
+    "resource": "Mana",
+    "date": "2009-08-19",
+    "rangetype": "Melee",
+    "adaptivetype": "Physical",
+    "name": "Gangplank",
+    "herotype": "Fighter",
+    "id": 41,
+    "client_positions": ["Top"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2009-09-19",
     "rangetype": "Ranged",
+    "adaptivetype": "Physical",
+    "name": "Corki",
+    "herotype": "Marksman",
+    "id": 42,
+    "client_positions": ["Bottom"]
+  },
+  {
+    "resource": "Mana",
     "date": "2011-02-01",
-    "resource": "Mana",
-    "apiname": "Karma",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 43
+    "name": "Karma",
+    "herotype": "Mage",
+    "id": 43,
+    "client_positions": ["Middle", "Support"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2009-08-19",
-    "resource": "Mana",
-    "apiname": "Taric",
-    "herotype": "Support",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 44
+    "name": "Taric",
+    "herotype": "Support",
+    "id": 44,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2009-07-24",
-    "resource": "Mana",
-    "apiname": "Veigar",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 45
+    "name": "Veigar",
+    "herotype": "Mage",
+    "id": 45,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2010-12-01",
-    "resource": "Mana",
-    "apiname": "Trundle",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 48
+    "name": "Trundle",
+    "herotype": "Fighter",
+    "id": 48,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Middle",
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2010-10-05",
-    "resource": "Mana",
-    "apiname": "Swain",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 50
+    "name": "Swain",
+    "herotype": "Mage",
+    "id": 50,
+    "client_positions": ["Middle", "Support"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2011-01-04",
-    "resource": "Mana",
-    "apiname": "Caitlyn",
+    "rangetype": "Ranged",
+    "adaptivetype": "Physical",
+    "name": "Caitlyn",
     "herotype": "Marksman",
-    "adaptivetype": "Physical",
-    "id": 51
+    "id": 51,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Melee",
-    "date": "2009-09-02",
     "resource": "Mana",
-    "apiname": "Blitzcrank",
-    "herotype": "Tank",
+    "date": "2009-09-02",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 53
+    "name": "Blitzcrank",
+    "herotype": "Tank",
+    "id": 53,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2009-09-02",
     "resource": "Mana",
-    "apiname": "Malphite",
-    "herotype": "Tank",
+    "date": "2009-09-02",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 54
+    "name": "Malphite",
+    "herotype": "Tank",
+    "id": 54,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "None",
     "date": "2009-09-19",
-    "resource": "None",
-    "apiname": "Katarina",
-    "herotype": "Assassin",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 55
+    "name": "Katarina",
+    "herotype": "Assassin",
+    "id": 55,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2011-03-15",
-    "resource": "Mana",
-    "apiname": "Nocturne",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 56
+    "name": "Nocturne",
+    "herotype": "Fighter",
+    "id": 56,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2011-02-16",
-    "resource": "Mana",
-    "apiname": "Maokai",
-    "herotype": "Tank",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 57
+    "name": "Maokai",
+    "herotype": "Tank",
+    "id": 57,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Fury",
     "date": "2011-01-18",
-    "resource": "Fury",
-    "apiname": "Renekton",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 58
+    "name": "Renekton",
+    "herotype": "Fighter",
+    "id": 58,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2011-03-01",
-    "resource": "Mana",
-    "apiname": "JarvanIV",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 59
+    "name": "Jarvan IV",
+    "herotype": "Fighter",
+    "id": 59,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2012-10-26",
-    "resource": "Mana",
-    "apiname": "Elise",
-    "herotype": "Assassin",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 60
+    "name": "Elise",
+    "herotype": "Assassin",
+    "id": 60,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2011-06-01",
-    "resource": "Mana",
-    "apiname": "Orianna",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 61
+    "name": "Orianna",
+    "herotype": "Mage",
+    "id": 61,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2011-07-26",
-    "resource": "Mana",
-    "apiname": "MonkeyKing",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 62
+    "name": "Wukong",
+    "herotype": "Fighter",
+    "id": 62,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Jungle",
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2011-04-12",
-    "resource": "Mana",
-    "apiname": "Brand",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 63
+    "name": "Brand",
+    "herotype": "Mage",
+    "id": 63,
+    "client_positions": ["Jungle", "Support"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Energy",
     "date": "2011-04-01",
-    "resource": "Energy",
-    "apiname": "LeeSin",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 64
+    "name": "Lee Sin",
+    "herotype": "Fighter",
+    "id": 64,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2011-05-10",
-    "resource": "Mana",
-    "apiname": "Vayne",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 67
+    "name": "Vayne",
+    "herotype": "Marksman",
+    "id": 67,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2011-04-26",
     "resource": "Heat",
-    "apiname": "Rumble",
-    "herotype": "Fighter",
+    "date": "2011-04-26",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 68
+    "name": "Rumble",
+    "herotype": "Fighter",
+    "id": 68,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2010-12-14",
-    "resource": "Mana",
-    "apiname": "Cassiopeia",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 69
+    "name": "Cassiopeia",
+    "herotype": "Mage",
+    "id": 69,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Jungle",
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2011-08-09",
-    "resource": "Mana",
-    "apiname": "Skarner",
-    "herotype": "Tank",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 72
+    "name": "Skarner",
+    "herotype": "Tank",
+    "id": 72,
+    "client_positions": ["Jungle", "Top"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2009-10-10",
-    "resource": "Mana",
-    "apiname": "Heimerdinger",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 74
+    "name": "Heimerdinger",
+    "herotype": "Mage",
+    "id": 74,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2009-10-01",
-    "resource": "Mana",
-    "apiname": "Nasus",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 75
+    "name": "Nasus",
+    "herotype": "Fighter",
+    "id": 75,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2009-12-17",
-    "resource": "Mana",
-    "apiname": "Nidalee",
-    "herotype": "Assassin",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 76
+    "name": "Nidalee",
+    "herotype": "Assassin",
+    "id": 76,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Top",
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2009-12-02",
-    "resource": "Mana",
-    "apiname": "Udyr",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 77
+    "name": "Udyr",
+    "herotype": "Fighter",
+    "id": 77,
+    "client_positions": ["Top", "Jungle"]
   },
   {
-    "client_positions": [
-      "Top",
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2010-01-13",
-    "resource": "Mana",
-    "apiname": "Poppy",
+    "rangetype": "Melee",
+    "adaptivetype": "Physical",
+    "name": "Poppy",
     "herotype": "Tank",
-    "adaptivetype": "Physical",
-    "id": 78
+    "id": 78,
+    "client_positions": ["Top", "Jungle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2010-02-02",
     "resource": "Mana",
-    "apiname": "Gragas",
-    "herotype": "Fighter",
+    "date": "2010-02-02",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 79
-  },
-  {
-    "client_positions": [
-      "Top",
-      "Support"
-    ],
-    "rangetype": "Melee",
-    "date": "2010-02-02",
-    "resource": "Mana",
-    "apiname": "Pantheon",
+    "name": "Gragas",
     "herotype": "Fighter",
-    "adaptivetype": "Physical",
-    "id": 80
+    "id": 79,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
+    "date": "2010-02-02",
+    "rangetype": "Melee",
+    "adaptivetype": "Physical",
+    "name": "Pantheon",
+    "herotype": "Fighter",
+    "id": 80,
+    "client_positions": ["Top", "Support"]
+  },
+  {
+    "resource": "Mana",
     "date": "2010-03-16",
-    "resource": "Mana",
-    "apiname": "Ezreal",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 81
+    "name": "Ezreal",
+    "herotype": "Marksman",
+    "id": 81,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2010-02-24",
     "resource": "Shield",
-    "apiname": "Mordekaiser",
-    "herotype": "Fighter",
+    "date": "2010-02-24",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 82
+    "name": "Mordekaiser",
+    "herotype": "Fighter",
+    "id": 82,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2011-06-22",
-    "resource": "Mana",
-    "apiname": "Yorick",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 83
+    "name": "Yorick",
+    "herotype": "Fighter",
+    "id": 83,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Top",
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Energy",
     "date": "2010-05-11",
-    "resource": "Energy",
-    "apiname": "Akali",
-    "herotype": "Assassin",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 84
+    "name": "Akali",
+    "herotype": "Assassin",
+    "id": 84,
+    "client_positions": ["Top", "Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Energy",
     "date": "2010-04-08",
-    "resource": "Energy",
-    "apiname": "Kennen",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 85
+    "name": "Kennen",
+    "herotype": "Mage",
+    "id": 85,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "None",
     "date": "2010-04-27",
-    "resource": "None",
-    "apiname": "Garen",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 86
+    "name": "Garen",
+    "herotype": "Fighter",
+    "id": 86,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2011-07-13",
-    "resource": "Mana",
-    "apiname": "Leona",
-    "herotype": "Tank",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 89
+    "name": "Leona",
+    "herotype": "Tank",
+    "id": 89,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2010-06-01",
-    "resource": "Mana",
-    "apiname": "Malzahar",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 90
+    "name": "Malzahar",
+    "herotype": "Mage",
+    "id": 90,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2011-08-24",
-    "resource": "Mana",
-    "apiname": "Talon",
-    "herotype": "Assassin",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 91
+    "name": "Talon",
+    "herotype": "Assassin",
+    "id": 91,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "None",
     "date": "2011-09-14",
-    "resource": "None",
-    "apiname": "Riven",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 92
+    "name": "Riven",
+    "herotype": "Fighter",
+    "id": 92,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2010-06-24",
-    "resource": "Mana",
-    "apiname": "KogMaw",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 96
+    "name": "Kog'Maw",
+    "herotype": "Marksman",
+    "id": 96,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Energy",
     "date": "2010-03-24",
-    "resource": "Energy",
-    "apiname": "Shen",
-    "herotype": "Tank",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 98
+    "name": "Shen",
+    "herotype": "Tank",
+    "id": 98,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Middle",
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2010-10-19",
-    "resource": "Mana",
-    "apiname": "Lux",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 99
+    "name": "Lux",
+    "herotype": "Mage",
+    "id": 99,
+    "client_positions": ["Middle", "Support"]
   },
   {
-    "client_positions": [
-      "Middle",
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2011-10-05",
-    "resource": "Mana",
-    "apiname": "Xerath",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 101
+    "name": "Xerath",
+    "herotype": "Mage",
+    "id": 101,
+    "client_positions": ["Middle", "Support"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Fury",
     "date": "2011-11-01",
-    "resource": "Fury",
-    "apiname": "Shyvana",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 102
+    "name": "Shyvana",
+    "herotype": "Fighter",
+    "id": 102,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2011-12-14",
-    "resource": "Mana",
-    "apiname": "Ahri",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 103
+    "name": "Ahri",
+    "herotype": "Mage",
+    "id": 103,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2011-10-19",
-    "resource": "Mana",
-    "apiname": "Graves",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 104
+    "name": "Graves",
+    "herotype": "Marksman",
+    "id": 104,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2011-11-15",
-    "resource": "Mana",
-    "apiname": "Fizz",
-    "herotype": "Assassin",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 105
+    "name": "Fizz",
+    "herotype": "Assassin",
+    "id": 105,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2011-11-29",
-    "resource": "Mana",
-    "apiname": "Volibear",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 106
+    "name": "Volibear",
+    "herotype": "Fighter",
+    "id": 106,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2012-08-21",
     "resource": "Ferocity",
-    "apiname": "Rengar",
-    "herotype": "Assassin",
+    "date": "2012-08-21",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 107
+    "name": "Rengar",
+    "herotype": "Assassin",
+    "id": 107,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2012-05-08",
-    "resource": "Mana",
-    "apiname": "Varus",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 110
+    "name": "Varus",
+    "herotype": "Marksman",
+    "id": 110,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2012-02-14",
-    "resource": "Mana",
-    "apiname": "Nautilus",
-    "herotype": "Tank",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 111
+    "name": "Nautilus",
+    "herotype": "Tank",
+    "id": 111,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2011-12-29",
-    "resource": "Mana",
-    "apiname": "Viktor",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 112
+    "name": "Viktor",
+    "herotype": "Mage",
+    "id": 112,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2012-01-17",
-    "resource": "Mana",
-    "apiname": "Sejuani",
-    "herotype": "Tank",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 113
+    "name": "Sejuani",
+    "herotype": "Tank",
+    "id": 113,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2012-02-29",
-    "resource": "Mana",
-    "apiname": "Fiora",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 114
+    "name": "Fiora",
+    "herotype": "Fighter",
+    "id": 114,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2012-02-01",
-    "resource": "Mana",
-    "apiname": "Ziggs",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 115
+    "name": "Ziggs",
+    "herotype": "Mage",
+    "id": 115,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2012-03-20",
-    "resource": "Mana",
-    "apiname": "Lulu",
-    "herotype": "Support",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 117
+    "name": "Lulu",
+    "herotype": "Support",
+    "id": 117,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2012-06-06",
-    "resource": "Mana",
-    "apiname": "Draven",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 119
+    "name": "Draven",
+    "herotype": "Marksman",
+    "id": 119,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2012-04-18",
-    "resource": "Mana",
-    "apiname": "Hecarim",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 120
+    "name": "Hecarim",
+    "herotype": "Fighter",
+    "id": 120,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2012-09-27",
-    "resource": "Mana",
-    "apiname": "Khazix",
-    "herotype": "Assassin",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 121
+    "name": "Kha'Zix",
+    "herotype": "Assassin",
+    "id": 121,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2012-05-23",
-    "resource": "Mana",
-    "apiname": "Darius",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 122
+    "name": "Darius",
+    "herotype": "Fighter",
+    "id": 122,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2012-07-07",
-    "resource": "Mana",
-    "apiname": "Jayce",
-    "herotype": "Fighter",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 126
+    "name": "Jayce",
+    "herotype": "Fighter",
+    "id": 126,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2013-04-30",
-    "resource": "Mana",
-    "apiname": "Lissandra",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 127
+    "name": "Lissandra",
+    "herotype": "Mage",
+    "id": 127,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Jungle",
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2012-08-07",
-    "resource": "Mana",
-    "apiname": "Diana",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 131
+    "name": "Diana",
+    "herotype": "Fighter",
+    "id": 131,
+    "client_positions": ["Jungle", "Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2013-03-01",
-    "resource": "Mana",
-    "apiname": "Quinn",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 133
+    "name": "Quinn",
+    "herotype": "Marksman",
+    "id": 133,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2012-09-13",
-    "resource": "Mana",
-    "apiname": "Syndra",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 134
+    "name": "Syndra",
+    "herotype": "Mage",
+    "id": 134,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2016-03-24",
-    "resource": "Mana",
-    "apiname": "AurelionSol",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 136
+    "name": "Aurelion Sol",
+    "herotype": "Mage",
+    "id": 136,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2017-07-12",
-    "resource": "Mana",
-    "apiname": "Kayn",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 141
+    "name": "Kayn",
+    "herotype": "Fighter",
+    "id": 141,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2017-11-21",
-    "resource": "Mana",
-    "apiname": "Zoe",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 142
+    "name": "Zoe",
+    "herotype": "Mage",
+    "id": 142,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2012-07-24",
-    "resource": "Mana",
-    "apiname": "Zyra",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 143
+    "name": "Zyra",
+    "herotype": "Mage",
+    "id": 143,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2018-03-07",
-    "resource": "Mana",
-    "apiname": "Kaisa",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 145
+    "name": "Kai'Sa",
+    "herotype": "Marksman",
+    "id": 145,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Bottom",
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2020-10-29",
-    "resource": "Mana",
-    "apiname": "Seraphine",
-    "herotype": "Support",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 147
+    "name": "Seraphine",
+    "herotype": "Support",
+    "id": 147,
+    "client_positions": ["Bottom", "Support"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Ranged",
-    "date": "2014-08-14",
     "resource": "Rage",
-    "apiname": "Gnar",
-    "herotype": "Fighter",
+    "date": "2014-08-14",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 150
+    "name": "Gnar",
+    "herotype": "Fighter",
+    "id": 150,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2013-03-29",
     "resource": "Health",
-    "apiname": "Zac",
-    "herotype": "Tank",
+    "date": "2013-03-29",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 154
+    "name": "Zac",
+    "herotype": "Tank",
+    "id": 154,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Top",
-      "Middle",
-      "Bottom"
-    ],
-    "rangetype": "Melee",
+    "resource": "Flow",
     "date": "2013-12-13",
-    "resource": "Flow",
-    "apiname": "Yasuo",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 157
+    "name": "Yasuo",
+    "herotype": "Fighter",
+    "id": 157,
+    "client_positions": ["Top", "Middle", "Bottom"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2014-02-27",
-    "resource": "Mana",
-    "apiname": "Velkoz",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 161
+    "name": "Vel'Koz",
+    "herotype": "Mage",
+    "id": 161,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Jungle",
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2016-05-18",
-    "resource": "Mana",
-    "apiname": "Taliyah",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 163
+    "name": "Taliyah",
+    "herotype": "Mage",
+    "id": 163,
+    "client_positions": ["Jungle", "Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2016-12-07",
-    "resource": "Mana",
-    "apiname": "Camille",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 164
+    "name": "Camille",
+    "herotype": "Fighter",
+    "id": 164,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2021-07-22",
-    "resource": "Mana",
-    "apiname": "Akshan",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 166
+    "name": "Akshan",
+    "herotype": "Marksman",
+    "id": 166,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "None",
     "date": "2022-06-09",
-    "resource": "None",
-    "apiname": "Belveth",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 200
+    "name": "Bel'Veth",
+    "herotype": "Fighter",
+    "id": 200,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2014-05-12",
-    "resource": "Mana",
-    "apiname": "Braum",
-    "herotype": "Tank",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 201
+    "name": "Braum",
+    "herotype": "Tank",
+    "id": 201,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2016-02-01",
-    "resource": "Mana",
-    "apiname": "Jhin",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 202
+    "name": "Jhin",
+    "herotype": "Marksman",
+    "id": 202,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2015-10-14",
-    "resource": "Mana",
-    "apiname": "Kindred",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 203
+    "name": "Kindred",
+    "herotype": "Marksman",
+    "id": 203,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2022-01-20",
-    "resource": "Mana",
-    "apiname": "Zeri",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 221
+    "name": "Zeri",
+    "herotype": "Marksman",
+    "id": 221,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2013-10-10",
-    "resource": "Mana",
-    "apiname": "Jinx",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 222
+    "name": "Jinx",
+    "herotype": "Marksman",
+    "id": 222,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2015-07-09",
-    "resource": "Mana",
-    "apiname": "TahmKench",
-    "herotype": "Tank",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 223
+    "name": "Tahm Kench",
+    "herotype": "Tank",
+    "id": 223,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2023-09-14",
     "resource": "Frenzy",
-    "apiname": "Briar",
-    "herotype": "Fighter",
+    "date": "2023-09-14",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 233
+    "name": "Briar",
+    "herotype": "Fighter",
+    "id": 233,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2021-01-21",
     "resource": "None",
-    "apiname": "Viego",
-    "herotype": "Fighter",
+    "date": "2021-01-21",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 234
+    "name": "Viego",
+    "herotype": "Fighter",
+    "id": 234,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Bottom",
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2019-11-10",
-    "resource": "Mana",
-    "apiname": "Senna",
-    "herotype": "Support",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 235
+    "name": "Senna",
+    "herotype": "Support",
+    "id": 235,
+    "client_positions": ["Bottom", "Support"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2013-08-22",
-    "resource": "Mana",
-    "apiname": "Lucian",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 236
+    "name": "Lucian",
+    "herotype": "Marksman",
+    "id": 236,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Jungle",
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Energy",
     "date": "2012-11-13",
-    "resource": "Energy",
-    "apiname": "Zed",
-    "herotype": "Assassin",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 238
+    "name": "Zed",
+    "herotype": "Assassin",
+    "id": 238,
+    "client_positions": ["Jungle", "Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2016-08-10",
     "resource": "Courage",
-    "apiname": "Kled",
-    "herotype": "Fighter",
+    "date": "2016-08-10",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 240
+    "name": "Kled",
+    "herotype": "Fighter",
+    "id": 240,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Jungle",
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2015-05-29",
-    "resource": "Mana",
-    "apiname": "Ekko",
-    "herotype": "Assassin",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 245
+    "name": "Ekko",
+    "herotype": "Assassin",
+    "id": 245,
+    "client_positions": ["Jungle", "Middle"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2019-06-28",
-    "resource": "Mana",
-    "apiname": "Qiyana",
-    "herotype": "Assassin",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 246
+    "name": "Qiyana",
+    "herotype": "Assassin",
+    "id": 246,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2012-12-19",
-    "resource": "Mana",
-    "apiname": "Vi",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 254
+    "name": "Vi",
+    "herotype": "Fighter",
+    "id": 254,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2013-06-13",
     "resource": "Blood Well",
-    "apiname": "Aatrox",
-    "herotype": "Fighter",
+    "date": "2013-06-13",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 266
+    "name": "Aatrox",
+    "herotype": "Fighter",
+    "id": 266,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2012-12-07",
-    "resource": "Mana",
-    "apiname": "Nami",
-    "herotype": "Support",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 267
+    "name": "Nami",
+    "herotype": "Support",
+    "id": 267,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2014-09-16",
-    "resource": "Mana",
-    "apiname": "Azir",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 268
+    "name": "Azir",
+    "herotype": "Mage",
+    "id": 268,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2019-05-14",
-    "resource": "Mana",
-    "apiname": "Yuumi",
-    "herotype": "Support",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 350
+    "name": "Yuumi",
+    "herotype": "Support",
+    "id": 350,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2020-09-21",
-    "resource": "Mana",
-    "apiname": "Samira",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 360
+    "name": "Samira",
+    "herotype": "Marksman",
+    "id": 360,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2013-01-23",
-    "resource": "Mana",
-    "apiname": "Thresh",
-    "herotype": "Support",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 412
+    "name": "Thresh",
+    "herotype": "Support",
+    "id": 412,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2015-11-24",
-    "resource": "Mana",
-    "apiname": "Illaoi",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 420
+    "name": "Illaoi",
+    "herotype": "Fighter",
+    "id": 420,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2014-12-11",
     "resource": "Fury",
-    "apiname": "RekSai",
-    "herotype": "Fighter",
+    "date": "2014-12-11",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 421
+    "name": "Rek'Sai",
+    "herotype": "Fighter",
+    "id": 421,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2016-10-05",
-    "resource": "Mana",
-    "apiname": "Ivern",
-    "herotype": "Support",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 427
+    "name": "Ivern",
+    "herotype": "Support",
+    "id": 427,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2014-11-20",
-    "resource": "Mana",
-    "apiname": "Kalista",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 429
+    "name": "Kalista",
+    "herotype": "Marksman",
+    "id": 429,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2015-03-12",
-    "resource": "Mana",
-    "apiname": "Bard",
-    "herotype": "Support",
-    "adaptivetype": "Magic",
-    "id": 432
-  },
-  {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Melee",
-    "date": "2017-04-19",
-    "resource": "Mana",
-    "apiname": "Rakan",
-    "herotype": "Support",
-    "adaptivetype": "Magic",
-    "id": 497
-  },
-  {
-    "client_positions": [
-      "Bottom"
-    ],
     "rangetype": "Ranged",
-    "date": "2017-04-19",
-    "resource": "Mana",
-    "apiname": "Xayah",
-    "herotype": "Marksman",
-    "adaptivetype": "Physical",
-    "id": 498
+    "adaptivetype": "Magic",
+    "name": "Bard",
+    "herotype": "Support",
+    "id": 432,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
+    "resource": "Mana",
+    "date": "2017-04-19",
     "rangetype": "Melee",
+    "adaptivetype": "Magic",
+    "name": "Rakan",
+    "herotype": "Support",
+    "id": 497,
+    "client_positions": ["Support"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2017-04-19",
+    "rangetype": "Ranged",
+    "adaptivetype": "Physical",
+    "name": "Xayah",
+    "herotype": "Marksman",
+    "id": 498,
+    "client_positions": ["Bottom"]
+  },
+  {
+    "resource": "Mana",
     "date": "2017-08-23",
-    "resource": "Mana",
-    "apiname": "Ornn",
-    "herotype": "Tank",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 516
+    "name": "Ornn",
+    "herotype": "Tank",
+    "id": 516,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2019-01-25",
-    "resource": "Mana",
-    "apiname": "Sylas",
-    "herotype": "Mage",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 517
+    "name": "Sylas",
+    "herotype": "Mage",
+    "id": 517,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Middle",
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2018-12-05",
-    "resource": "Mana",
-    "apiname": "Neeko",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 518
+    "name": "Neeko",
+    "herotype": "Mage",
+    "id": 518,
+    "client_positions": ["Middle", "Support"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2019-12-11",
-    "resource": "Mana",
-    "apiname": "Aphelios",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 523
+    "name": "Aphelios",
+    "herotype": "Marksman",
+    "id": 523,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2020-12-10",
-    "resource": "Mana",
-    "apiname": "Rell",
-    "herotype": "Tank",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 526
+    "name": "Rell",
+    "herotype": "Tank",
+    "id": 526,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2018-05-31",
-    "resource": "Mana",
-    "apiname": "Pyke",
-    "herotype": "Support",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 555
+    "name": "Pyke",
+    "herotype": "Support",
+    "id": 555,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2021-09-23",
-    "resource": "Mana",
-    "apiname": "Vex",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 711
+    "name": "Vex",
+    "herotype": "Mage",
+    "id": 711,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Top",
-      "Middle"
-    ],
-    "rangetype": "Melee",
-    "date": "2020-08-06",
     "resource": "Flow",
-    "apiname": "Yone",
-    "herotype": "Fighter",
+    "date": "2020-08-06",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 777
+    "name": "Yone",
+    "herotype": "Fighter",
+    "id": 777,
+    "client_positions": ["Top", "Middle"]
   },
   {
-    "client_positions": [
-      "Top",
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2024-11-06",
     "resource": "Energy",
-    "apiname": "Ambessa",
-    "herotype": "Fighter",
+    "date": "2024-11-06",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 799
+    "name": "Ambessa",
+    "herotype": "Fighter",
+    "id": 799,
+    "client_positions": ["Top", "Jungle"]
   },
   {
-    "client_positions": [
-      "Middle",
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2025-01-23",
-    "resource": "Mana",
-    "apiname": "Mel",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 800
+    "name": "Mel",
+    "herotype": "Mage",
+    "id": 800,
+    "client_positions": ["Middle", "Support"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2025-07-16",
-    "resource": "Mana",
-    "apiname": "Yunara",
-    "herotype": "Marksman",
+    "rangetype": "Ranged",
     "adaptivetype": "Physical",
-    "id": 804
+    "name": "Yunara",
+    "herotype": "Marksman",
+    "id": 804,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2026-06-24",
-    "resource": "Mana",
-    "apiname": "Locke",
-    "herotype": "Assassin",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 805
+    "name": "Locke",
+    "herotype": "Assassin",
+    "id": 805,
+    "client_positions": ["Middle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
-    "date": "2020-01-14",
     "resource": "Grit",
-    "apiname": "Sett",
-    "herotype": "Fighter",
+    "date": "2020-01-14",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 875
+    "name": "Sett",
+    "herotype": "Fighter",
+    "id": 875,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Jungle"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2020-07-22",
-    "resource": "Mana",
-    "apiname": "Lillia",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 876
+    "name": "Lillia",
+    "herotype": "Fighter",
+    "id": 876,
+    "client_positions": ["Jungle"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2021-04-15",
-    "resource": "Mana",
-    "apiname": "Gwen",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Magic",
-    "id": 887
+    "name": "Gwen",
+    "herotype": "Fighter",
+    "id": 887,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2022-02-17",
-    "resource": "Mana",
-    "apiname": "Renata",
-    "herotype": "Support",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 888
+    "name": "Renata Glasc",
+    "herotype": "Support",
+    "id": 888,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Middle",
-      "Top"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2024-07-17",
-    "resource": "Mana",
-    "apiname": "Aurora",
-    "herotype": "Mage",
+    "rangetype": "Ranged",
     "adaptivetype": "Magic",
-    "id": 893
+    "name": "Aurora",
+    "herotype": "Mage",
+    "id": 893,
+    "client_positions": ["Middle", "Top"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2022-07-13",
-    "resource": "Mana",
-    "apiname": "Nilah",
-    "herotype": "Fighter",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 895
+    "name": "Nilah",
+    "herotype": "Fighter",
+    "id": 895,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Top"
-    ],
-    "rangetype": "Melee",
+    "resource": "Mana",
     "date": "2022-11-02",
-    "resource": "Mana",
-    "apiname": "KSante",
+    "rangetype": "Melee",
+    "adaptivetype": "Physical",
+    "name": "K'Sante",
     "herotype": "Tank",
-    "adaptivetype": "Physical",
-    "id": 897
+    "id": 897,
+    "client_positions": ["Top"]
   },
   {
-    "client_positions": [
-      "Bottom"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2024-01-31",
-    "resource": "Mana",
-    "apiname": "Smolder",
+    "rangetype": "Ranged",
+    "adaptivetype": "Physical",
+    "name": "Smolder",
     "herotype": "Marksman",
-    "adaptivetype": "Physical",
-    "id": 901
+    "id": 901,
+    "client_positions": ["Bottom"]
   },
   {
-    "client_positions": [
-      "Support"
-    ],
-    "rangetype": "Ranged",
+    "resource": "Mana",
     "date": "2023-03-23",
-    "resource": "Mana",
-    "apiname": "Milio",
-    "herotype": "Support",
-    "adaptivetype": "Magic",
-    "id": 902
-  },
-  {
-    "client_positions": [
-      "Top",
-      "Jungle"
-    ],
-    "rangetype": "Melee",
-    "date": "2025-11-19",
-    "resource": "Mana",
-    "apiname": "Zaahen",
-    "herotype": "Fighter",
-    "adaptivetype": "Physical",
-    "id": 904
-  },
-  {
-    "client_positions": [
-      "Middle",
-      "Support"
-    ],
     "rangetype": "Ranged",
-    "date": "2023-12-05",
-    "resource": "Mana",
-    "apiname": "Hwei",
-    "herotype": "Mage",
     "adaptivetype": "Magic",
-    "id": 910
+    "name": "Milio",
+    "herotype": "Support",
+    "id": 902,
+    "client_positions": ["Support"]
   },
   {
-    "client_positions": [
-      "Middle"
-    ],
-    "rangetype": "Melee",
-    "date": "2023-07-19",
     "resource": "Mana",
-    "apiname": "Naafiri",
-    "herotype": "Assassin",
+    "date": "2025-11-19",
+    "rangetype": "Melee",
     "adaptivetype": "Physical",
-    "id": 950
+    "name": "Zaahen",
+    "herotype": "Fighter",
+    "id": 904,
+    "client_positions": ["Top", "Jungle"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2023-12-05",
+    "rangetype": "Ranged",
+    "adaptivetype": "Magic",
+    "name": "Hwei",
+    "herotype": "Mage",
+    "id": 910,
+    "client_positions": ["Middle", "Support"]
+  },
+  {
+    "resource": "Mana",
+    "date": "2023-07-19",
+    "rangetype": "Melee",
+    "adaptivetype": "Physical",
+    "name": "Naafiri",
+    "herotype": "Assassin",
+    "id": 950,
+    "client_positions": ["Middle"]
   }
 ]
