@@ -159,8 +159,8 @@ for champ_name, champ_data in raw_champs.items():
     raw_date = champ_data.get("date")
     year = int(raw_date[:4]) if isinstance(raw_date, str) and len(raw_date) >= 4 and raw_date[:4].isdigit() else None
 
-    raw_positions = champ_data.get("client_positions")
-    client_positions = raw_positions if isinstance(raw_positions, list) else ([raw_positions] if raw_positions else [])
+    raw_positions = champ_data.get("external_positions")
+    external_positions = raw_positions if isinstance(raw_positions, list) else ([raw_positions] if raw_positions else [])
 
     regions = regions_by_champ.get(champ_name, [])
 
@@ -171,7 +171,7 @@ for champ_name, champ_data in raw_champs.items():
         "resource": champ_data.get("resource"),
         "rangetype": champ_data.get("rangetype"),
         "year": year,
-        "client_positions": client_positions,
+        "external_positions": external_positions,
         "adaptivetype": champ_data.get("adaptivetype"),
         "region": regions,
     }
