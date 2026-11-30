@@ -8,7 +8,8 @@
     "year": 2009,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Female"]
   },
   {
     "id": 2,
@@ -19,7 +20,8 @@
     "year": 2010,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Male"]
   },
   {
     "id": 3,
@@ -30,7 +32,8 @@
     "year": 2010,
     "external_positions": ["Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Male"]
   },
   {
     "id": 4,
@@ -41,7 +44,8 @@
     "year": 2009,
     "external_positions": ["Top", "Middle", "Bottom"],
     "adaptivetype": "Magic",
-    "region": ["Bilgewater"]
+    "region": ["Bilgewater"],
+    "gender": ["Male"]
   },
   {
     "id": 5,
@@ -52,7 +56,8 @@
     "year": 2010,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Male"]
   },
   {
     "id": 6,
@@ -63,7 +68,8 @@
     "year": 2010,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Male"]
   },
   {
     "id": 7,
@@ -74,7 +80,8 @@
     "year": 2010,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Female"]
   },
   {
     "id": 8,
@@ -85,7 +92,8 @@
     "year": 2010,
     "external_positions": ["Top", "Middle"],
     "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Male"]
   },
   {
     "id": 9,
@@ -96,7 +104,8 @@
     "year": 2009,
     "external_positions": ["Jungle"],
     "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Other"]
   },
   {
     "id": 10,
@@ -107,7 +116,8 @@
     "year": 2009,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Female"]
   },
   {
     "id": 11,
@@ -118,7 +128,8 @@
     "year": 2009,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 12,
@@ -129,7 +140,8 @@
     "year": 2009,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Male"]
   },
   {
     "id": 13,
@@ -140,7 +152,8 @@
     "year": 2009,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Male"]
   },
   {
     "id": 14,
@@ -151,7 +164,8 @@
     "year": 2009,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Male"]
   },
   {
     "id": 15,
@@ -162,7 +176,8 @@
     "year": 2009,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Female"]
   },
   {
     "id": 16,
@@ -173,7 +188,8 @@
     "year": 2009,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Targon"]
+    "region": ["Targon"],
+    "gender": ["Female"]
   },
   {
     "id": 17,
@@ -184,7 +200,8 @@
     "year": 2009,
     "external_positions": ["Top", "Jungle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Bandle City"]
+    "region": ["Bandle City"],
+    "gender": ["Male"]
   },
   {
     "id": 18,
@@ -195,7 +212,8 @@
     "year": 2009,
     "external_positions": ["Middle", "Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Bandle City"]
+    "region": ["Bandle City"],
+    "gender": ["Female"]
   },
   {
     "id": 19,
@@ -206,7 +224,8 @@
     "year": 2009,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Male"]
   },
   {
     "id": 20,
@@ -217,7 +236,8 @@
     "year": 2009,
     "external_positions": ["Jungle"],
     "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Male"]
   },
   {
     "id": 21,
@@ -228,7 +248,8 @@
     "year": 2010,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "region": ["Bilgewater"],
+    "gender": ["Female"]
   },
   {
     "id": 22,
@@ -239,7 +260,8 @@
     "year": 2009,
     "external_positions": ["Bottom", "Support"],
     "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Female"]
   },
   {
     "id": 23,
@@ -250,7 +272,8 @@
     "year": 2009,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Male"]
   },
   {
     "id": 24,
@@ -261,7 +284,8 @@
     "year": 2009,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Male"]
   },
   {
     "id": 25,
@@ -272,7 +296,8 @@
     "year": 2009,
     "external_positions": ["Support", "Middle"],
     "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Female"]
   },
   {
     "id": 26,
@@ -283,7 +308,8 @@
     "year": 2009,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Male"]
   },
   {
     "id": 27,
@@ -294,7 +320,8 @@
     "year": 2009,
     "external_positions": ["Top"],
     "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Male"]
   },
   {
     "id": 28,
@@ -305,7 +332,8 @@
     "year": 2009,
     "external_positions": ["Jungle"],
     "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Female"]
   },
   {
     "id": 29,
@@ -316,7 +344,8 @@
     "year": 2009,
     "external_positions": ["Bottom", "Support"],
     "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Male"]
   },
   {
     "id": 30,
@@ -327,7 +356,8 @@
     "year": 2009,
     "external_positions": ["Jungle"],
     "adaptivetype": "Magic",
-    "region": ["Shadow Isles"]
+    "region": ["Shadow Isles"],
+    "gender": ["Male"]
   },
   {
     "id": 31,
@@ -338,7 +368,8 @@
     "year": 2009,
     "external_positions": ["Top"],
     "adaptivetype": "Magic",
-    "region": ["Void"]
+    "region": ["Void"],
+    "gender": ["Other"]
   },
   {
     "id": 32,
@@ -349,7 +380,8 @@
     "year": 2009,
     "external_positions": ["Jungle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Male"]
   },
   {
     "id": 33,
@@ -360,7 +392,8 @@
     "year": 2009,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Male"]
   },
   {
     "id": 34,
@@ -371,7 +404,8 @@
     "year": 2009,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Female"]
   },
   {
     "id": 35,
@@ -382,7 +416,8 @@
     "year": 2009,
     "external_positions": ["Jungle", "Support"],
     "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Male"]
   },
   {
     "id": 36,
@@ -393,7 +428,8 @@
     "year": 2009,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Male"]
   },
   {
     "id": 37,
@@ -404,7 +440,8 @@
     "year": 2010,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Female"]
   },
   {
     "id": 38,
@@ -415,7 +452,8 @@
     "year": 2009,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Void"]
+    "region": ["Void"],
+    "gender": ["Male"]
   },
   {
     "id": 39,
@@ -426,7 +464,8 @@
     "year": 2010,
     "external_positions": ["Top", "Middle"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Female"]
   },
   {
     "id": 40,
@@ -437,7 +476,8 @@
     "year": 2009,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Female"]
   },
   {
     "id": 41,
@@ -448,7 +488,8 @@
     "year": 2009,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "region": ["Bilgewater"],
+    "gender": ["Male"]
   },
   {
     "id": 42,
@@ -459,7 +500,8 @@
     "year": 2009,
     "external_positions": ["Middle", "Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Bandle City"]
+    "region": ["Bandle City"],
+    "gender": ["Male"]
   },
   {
     "id": 43,
@@ -470,7 +512,8 @@
     "year": 2011,
     "external_positions": ["Top", "Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Female"]
   },
   {
     "id": 44,
@@ -481,7 +524,8 @@
     "year": 2009,
     "external_positions": ["Middle", "Support"],
     "adaptivetype": "Physical",
-    "region": ["Targon"]
+    "region": ["Targon"],
+    "gender": ["Male"]
   },
   {
     "id": 45,
@@ -492,7 +536,8 @@
     "year": 2009,
     "external_positions": ["Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Bandle City"]
+    "region": ["Bandle City"],
+    "gender": ["Male"]
   },
   {
     "id": 48,
@@ -503,7 +548,8 @@
     "year": 2010,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Male"]
   },
   {
     "id": 50,
@@ -514,7 +560,8 @@
     "year": 2010,
     "external_positions": ["Middle", "Support", "Bottom"],
     "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Male"]
   },
   {
     "id": 51,
@@ -525,7 +572,8 @@
     "year": 2011,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Piltover"]
+    "region": ["Piltover"],
+    "gender": ["Female"]
   },
   {
     "id": 53,
@@ -536,7 +584,8 @@
     "year": 2009,
     "external_positions": ["Support"],
     "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Other"]
   },
   {
     "id": 54,
@@ -547,7 +596,8 @@
     "year": 2009,
     "external_positions": ["Top", "Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Ixtal"]
+    "region": ["Ixtal"],
+    "gender": ["Male"]
   },
   {
     "id": 55,
@@ -558,7 +608,8 @@
     "year": 2009,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Female"]
   },
   {
     "id": 56,
@@ -569,7 +620,8 @@
     "year": 2011,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Other"]
   },
   {
     "id": 57,
@@ -580,7 +632,8 @@
     "year": 2011,
     "external_positions": ["Top", "Jungle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Shadow Isles"]
+    "region": ["Shadow Isles"],
+    "gender": ["Male"]
   },
   {
     "id": 58,
@@ -591,7 +644,8 @@
     "year": 2011,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Male"]
   },
   {
     "id": 59,
@@ -602,7 +656,8 @@
     "year": 2011,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Male"]
   },
   {
     "id": 60,
@@ -613,7 +668,8 @@
     "year": 2012,
     "external_positions": ["Jungle"],
     "adaptivetype": "Magic",
-    "region": ["Shadow Isles"]
+    "region": ["Shadow Isles"],
+    "gender": ["Female"]
   },
   {
     "id": 61,
@@ -624,7 +680,8 @@
     "year": 2011,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Piltover"]
+    "region": ["Piltover"],
+    "gender": ["Female"]
   },
   {
     "id": 62,
@@ -635,7 +692,8 @@
     "year": 2011,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 63,
@@ -646,7 +704,8 @@
     "year": 2011,
     "external_positions": ["Jungle", "Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Male"]
   },
   {
     "id": 64,
@@ -657,7 +716,8 @@
     "year": 2011,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 67,
@@ -668,7 +728,8 @@
     "year": 2011,
     "external_positions": ["Top", "Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Female"]
   },
   {
     "id": 68,
@@ -679,7 +740,8 @@
     "year": 2011,
     "external_positions": ["Top", "Middle"],
     "adaptivetype": "Magic",
-    "region": ["Bandle City"]
+    "region": ["Bandle City"],
+    "gender": ["Male"]
   },
   {
     "id": 69,
@@ -690,7 +752,8 @@
     "year": 2010,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Female"]
   },
   {
     "id": 72,
@@ -701,7 +764,8 @@
     "year": 2011,
     "external_positions": ["Jungle", "Top"],
     "adaptivetype": "Physical",
-    "region": ["Ixtal"]
+    "region": ["Ixtal"],
+    "gender": ["Male"]
   },
   {
     "id": 74,
@@ -712,7 +776,8 @@
     "year": 2009,
     "external_positions": ["Top", "Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Piltover"]
+    "region": ["Piltover"],
+    "gender": ["Male"]
   },
   {
     "id": 75,
@@ -723,7 +788,8 @@
     "year": 2009,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Male"]
   },
   {
     "id": 76,
@@ -734,7 +800,8 @@
     "year": 2009,
     "external_positions": ["Jungle"],
     "adaptivetype": "Magic",
-    "region": ["Ixtal"]
+    "region": ["Ixtal"],
+    "gender": ["Female"]
   },
   {
     "id": 77,
@@ -745,7 +812,8 @@
     "year": 2009,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Male"]
   },
   {
     "id": 78,
@@ -756,7 +824,8 @@
     "year": 2010,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Female"]
   },
   {
     "id": 79,
@@ -767,7 +836,8 @@
     "year": 2010,
     "external_positions": ["Top", "Jungle", "Middle"],
     "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Male"]
   },
   {
     "id": 80,
@@ -778,7 +848,8 @@
     "year": 2010,
     "external_positions": ["Top", "Jungle", "Middle", "Support"],
     "adaptivetype": "Physical",
-    "region": ["Targon"]
+    "region": ["Targon"],
+    "gender": ["Male"]
   },
   {
     "id": 81,
@@ -789,7 +860,8 @@
     "year": 2010,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Piltover"]
+    "region": ["Piltover"],
+    "gender": ["Male"]
   },
   {
     "id": 82,
@@ -800,7 +872,8 @@
     "year": 2010,
     "external_positions": ["Top"],
     "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Male"]
   },
   {
     "id": 83,
@@ -811,7 +884,8 @@
     "year": 2011,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Shadow Isles"]
+    "region": ["Shadow Isles"],
+    "gender": ["Male"]
   },
   {
     "id": 84,
@@ -822,7 +896,8 @@
     "year": 2010,
     "external_positions": ["Top", "Middle"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Female"]
   },
   {
     "id": 85,
@@ -833,7 +908,8 @@
     "year": 2010,
     "external_positions": ["Top"],
     "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 86,
@@ -844,7 +920,8 @@
     "year": 2010,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Male"]
   },
   {
     "id": 89,
@@ -855,7 +932,8 @@
     "year": 2011,
     "external_positions": ["Support"],
     "adaptivetype": "Physical",
-    "region": ["Targon"]
+    "region": ["Targon"],
+    "gender": ["Female"]
   },
   {
     "id": 90,
@@ -866,7 +944,8 @@
     "year": 2010,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Void"]
+    "region": ["Void"],
+    "gender": ["Male"]
   },
   {
     "id": 91,
@@ -877,7 +956,8 @@
     "year": 2011,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Male"]
   },
   {
     "id": 92,
@@ -888,7 +968,8 @@
     "year": 2011,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Female"]
   },
   {
     "id": 96,
@@ -899,7 +980,8 @@
     "year": 2010,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Void"]
+    "region": ["Void"],
+    "gender": ["Other"]
   },
   {
     "id": 98,
@@ -910,7 +992,8 @@
     "year": 2010,
     "external_positions": ["Top", "Support"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 99,
@@ -921,7 +1004,8 @@
     "year": 2010,
     "external_positions": ["Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Female"]
   },
   {
     "id": 101,
@@ -932,7 +1016,8 @@
     "year": 2011,
     "external_positions": ["Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Male"]
   },
   {
     "id": 102,
@@ -943,7 +1028,8 @@
     "year": 2011,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Female"]
   },
   {
     "id": 103,
@@ -954,7 +1040,8 @@
     "year": 2011,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Female"]
   },
   {
     "id": 104,
@@ -965,7 +1052,8 @@
     "year": 2011,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "region": ["Bilgewater"],
+    "gender": ["Male"]
   },
   {
     "id": 105,
@@ -976,7 +1064,8 @@
     "year": 2011,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Bilgewater"]
+    "region": ["Bilgewater"],
+    "gender": ["Male"]
   },
   {
     "id": 106,
@@ -987,7 +1076,8 @@
     "year": 2011,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Male"]
   },
   {
     "id": 107,
@@ -998,7 +1088,8 @@
     "year": 2012,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Ixtal"]
+    "region": ["Ixtal"],
+    "gender": ["Male"]
   },
   {
     "id": 110,
@@ -1009,7 +1100,8 @@
     "year": 2012,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 111,
@@ -1020,7 +1112,8 @@
     "year": 2012,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Bilgewater"]
+    "region": ["Bilgewater"],
+    "gender": ["Male"]
   },
   {
     "id": 112,
@@ -1031,7 +1124,8 @@
     "year": 2011,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Male"]
   },
   {
     "id": 113,
@@ -1042,7 +1136,8 @@
     "year": 2012,
     "external_positions": ["Jungle"],
     "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Female"]
   },
   {
     "id": 114,
@@ -1053,7 +1148,8 @@
     "year": 2012,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Female"]
   },
   {
     "id": 115,
@@ -1064,7 +1160,8 @@
     "year": 2012,
     "external_positions": ["Middle", "Bottom"],
     "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Male"]
   },
   {
     "id": 117,
@@ -1075,7 +1172,8 @@
     "year": 2012,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Bandle City"]
+    "region": ["Bandle City"],
+    "gender": ["Female"]
   },
   {
     "id": 119,
@@ -1086,7 +1184,8 @@
     "year": 2012,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Male"]
   },
   {
     "id": 120,
@@ -1097,7 +1196,8 @@
     "year": 2012,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Shadow Isles"]
+    "region": ["Shadow Isles"],
+    "gender": ["Male"]
   },
   {
     "id": 121,
@@ -1108,7 +1208,8 @@
     "year": 2012,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Void"]
+    "region": ["Void"],
+    "gender": ["Other"]
   },
   {
     "id": 122,
@@ -1119,7 +1220,8 @@
     "year": 2012,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Male"]
   },
   {
     "id": 126,
@@ -1130,7 +1232,8 @@
     "year": 2012,
     "external_positions": ["Top", "Middle"],
     "adaptivetype": "Physical",
-    "region": ["Piltover"]
+    "region": ["Piltover"],
+    "gender": ["Male"]
   },
   {
     "id": 127,
@@ -1141,7 +1244,8 @@
     "year": 2013,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Female"]
   },
   {
     "id": 131,
@@ -1152,7 +1256,8 @@
     "year": 2012,
     "external_positions": ["Jungle", "Middle"],
     "adaptivetype": "Magic",
-    "region": ["Targon"]
+    "region": ["Targon"],
+    "gender": ["Female"]
   },
   {
     "id": 133,
@@ -1163,7 +1268,8 @@
     "year": 2013,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Female"]
   },
   {
     "id": 134,
@@ -1174,7 +1280,8 @@
     "year": 2012,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Female"]
   },
   {
     "id": 136,
@@ -1185,7 +1292,8 @@
     "year": 2016,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Targon"]
+    "region": ["Targon"],
+    "gender": ["Male"]
   },
   {
     "id": 141,
@@ -1196,7 +1304,8 @@
     "year": 2017,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 142,
@@ -1207,7 +1316,8 @@
     "year": 2017,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Targon"]
+    "region": ["Targon"],
+    "gender": ["Female"]
   },
   {
     "id": 143,
@@ -1218,7 +1328,8 @@
     "year": 2012,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Ixtal"]
+    "region": ["Ixtal"],
+    "gender": ["Female"]
   },
   {
     "id": 145,
@@ -1229,7 +1340,8 @@
     "year": 2018,
     "external_positions": ["Bottom"],
     "adaptivetype": "Magic",
-    "region": ["Void"]
+    "region": ["Void"],
+    "gender": ["Female"]
   },
   {
     "id": 147,
@@ -1240,7 +1352,8 @@
     "year": 2020,
     "external_positions": ["Bottom", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Piltover"]
+    "region": ["Piltover"],
+    "gender": ["Female"]
   },
   {
     "id": 150,
@@ -1251,7 +1364,8 @@
     "year": 2014,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Male"]
   },
   {
     "id": 154,
@@ -1262,7 +1376,8 @@
     "year": 2013,
     "external_positions": ["Top", "Jungle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Male"]
   },
   {
     "id": 157,
@@ -1273,7 +1388,8 @@
     "year": 2013,
     "external_positions": ["Top", "Middle", "Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 161,
@@ -1284,7 +1400,8 @@
     "year": 2014,
     "external_positions": ["Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Void"]
+    "region": ["Void"],
+    "gender": ["Other"]
   },
   {
     "id": 163,
@@ -1295,7 +1412,8 @@
     "year": 2016,
     "external_positions": ["Jungle", "Middle"],
     "adaptivetype": "Magic",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Female"]
   },
   {
     "id": 164,
@@ -1306,7 +1424,8 @@
     "year": 2016,
     "external_positions": ["Top", "Support"],
     "adaptivetype": "Physical",
-    "region": ["Piltover"]
+    "region": ["Piltover"],
+    "gender": ["Female"]
   },
   {
     "id": 166,
@@ -1317,7 +1436,8 @@
     "year": 2021,
     "external_positions": ["Middle"],
     "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Male"]
   },
   {
     "id": 200,
@@ -1328,7 +1448,8 @@
     "year": 2022,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Void"]
+    "region": ["Void"],
+    "gender": ["Female"]
   },
   {
     "id": 201,
@@ -1339,7 +1460,8 @@
     "year": 2014,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Male"]
   },
   {
     "id": 202,
@@ -1350,7 +1472,8 @@
     "year": 2016,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 203,
@@ -1361,7 +1484,8 @@
     "year": 2015,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Other"]
   },
   {
     "id": 221,
@@ -1372,7 +1496,8 @@
     "year": 2022,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Female"]
   },
   {
     "id": 222,
@@ -1383,7 +1508,8 @@
     "year": 2013,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Female"]
   },
   {
     "id": 223,
@@ -1394,7 +1520,8 @@
     "year": 2015,
     "external_positions": ["Top", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Male"]
   },
   {
     "id": 233,
@@ -1405,7 +1532,8 @@
     "year": 2023,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Female"]
   },
   {
     "id": 234,
@@ -1416,7 +1544,8 @@
     "year": 2021,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Shadow Isles"]
+    "region": ["Shadow Isles"],
+    "gender": ["Male"]
   },
   {
     "id": 235,
@@ -1427,7 +1556,8 @@
     "year": 2019,
     "external_positions": ["Bottom", "Support"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Female"]
   },
   {
     "id": 236,
@@ -1438,7 +1568,8 @@
     "year": 2013,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Male"]
   },
   {
     "id": 238,
@@ -1449,7 +1580,8 @@
     "year": 2012,
     "external_positions": ["Jungle", "Middle"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 240,
@@ -1460,7 +1592,8 @@
     "year": 2016,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Male"]
   },
   {
     "id": 245,
@@ -1471,7 +1604,8 @@
     "year": 2015,
     "external_positions": ["Jungle", "Middle"],
     "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Male"]
   },
   {
     "id": 246,
@@ -1482,7 +1616,8 @@
     "year": 2019,
     "external_positions": ["Middle"],
     "adaptivetype": "Physical",
-    "region": ["Ixtal"]
+    "region": ["Ixtal"],
+    "gender": ["Female"]
   },
   {
     "id": 254,
@@ -1493,7 +1628,8 @@
     "year": 2012,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Piltover"]
+    "region": ["Piltover"],
+    "gender": ["Female"]
   },
   {
     "id": 266,
@@ -1504,7 +1640,8 @@
     "year": 2013,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Male"]
   },
   {
     "id": 267,
@@ -1515,7 +1652,8 @@
     "year": 2012,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Female"]
   },
   {
     "id": 268,
@@ -1526,7 +1664,8 @@
     "year": 2014,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Male"]
   },
   {
     "id": 350,
@@ -1537,7 +1676,8 @@
     "year": 2019,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Bandle City"]
+    "region": ["Bandle City"],
+    "gender": ["Female"]
   },
   {
     "id": 360,
@@ -1548,7 +1688,8 @@
     "year": 2020,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Female"]
   },
   {
     "id": 412,
@@ -1559,7 +1700,8 @@
     "year": 2013,
     "external_positions": ["Support"],
     "adaptivetype": "Physical",
-    "region": ["Shadow Isles"]
+    "region": ["Shadow Isles"],
+    "gender": ["Male"]
   },
   {
     "id": 420,
@@ -1570,7 +1712,8 @@
     "year": 2015,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "region": ["Bilgewater"],
+    "gender": ["Female"]
   },
   {
     "id": 421,
@@ -1581,7 +1724,8 @@
     "year": 2014,
     "external_positions": ["Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Void"]
+    "region": ["Void"],
+    "gender": ["Female"]
   },
   {
     "id": 427,
@@ -1592,7 +1736,8 @@
     "year": 2016,
     "external_positions": ["Jungle"],
     "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 429,
@@ -1603,7 +1748,8 @@
     "year": 2014,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Shadow Isles"]
+    "region": ["Shadow Isles"],
+    "gender": ["Female"]
   },
   {
     "id": 432,
@@ -1614,7 +1760,8 @@
     "year": 2015,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Male"]
   },
   {
     "id": 497,
@@ -1625,7 +1772,8 @@
     "year": 2017,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 498,
@@ -1636,7 +1784,8 @@
     "year": 2017,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Female"]
   },
   {
     "id": 516,
@@ -1647,7 +1796,8 @@
     "year": 2017,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Male"]
   },
   {
     "id": 517,
@@ -1658,7 +1808,8 @@
     "year": 2019,
     "external_positions": ["Top", "Middle"],
     "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Male"]
   },
   {
     "id": 518,
@@ -1669,7 +1820,8 @@
     "year": 2018,
     "external_positions": ["Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Ixtal"]
+    "region": ["Ixtal"],
+    "gender": ["Female"]
   },
   {
     "id": 523,
@@ -1680,7 +1832,8 @@
     "year": 2019,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Targon"]
+    "region": ["Targon"],
+    "gender": ["Male"]
   },
   {
     "id": 526,
@@ -1691,7 +1844,8 @@
     "year": 2020,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Female"]
   },
   {
     "id": 555,
@@ -1702,7 +1856,8 @@
     "year": 2018,
     "external_positions": ["Support"],
     "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "region": ["Bilgewater"],
+    "gender": ["Male"]
   },
   {
     "id": 711,
@@ -1713,7 +1868,8 @@
     "year": 2021,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Shadow Isles"]
+    "region": ["Shadow Isles"],
+    "gender": ["Female"]
   },
   {
     "id": 777,
@@ -1724,7 +1880,8 @@
     "year": 2020,
     "external_positions": ["Top", "Middle"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 799,
@@ -1735,7 +1892,8 @@
     "year": 2024,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Female"]
   },
   {
     "id": 800,
@@ -1746,7 +1904,8 @@
     "year": 2025,
     "external_positions": ["Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Female"]
   },
   {
     "id": 804,
@@ -1757,7 +1916,8 @@
     "year": 2025,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Female"]
   },
   {
     "id": 805,
@@ -1768,7 +1928,8 @@
     "year": 2026,
     "external_positions": ["Middle"],
     "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "region": ["Demacia"],
+    "gender": ["Male"]
   },
   {
     "id": 875,
@@ -1779,7 +1940,8 @@
     "year": 2020,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 876,
@@ -1790,7 +1952,8 @@
     "year": 2020,
     "external_positions": ["Jungle"],
     "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Female"]
   },
   {
     "id": 887,
@@ -1801,7 +1964,8 @@
     "year": 2021,
     "external_positions": ["Top", "Jungle"],
     "adaptivetype": "Magic",
-    "region": ["Shadow Isles"]
+    "region": ["Shadow Isles"],
+    "gender": ["Female"]
   },
   {
     "id": 888,
@@ -1812,7 +1976,8 @@
     "year": 2022,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "region": ["Zaun"],
+    "gender": ["Female"]
   },
   {
     "id": 893,
@@ -1823,7 +1988,8 @@
     "year": 2024,
     "external_positions": ["Middle", "Top"],
     "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "region": ["Freljord"],
+    "gender": ["Female"]
   },
   {
     "id": 895,
@@ -1834,7 +2000,8 @@
     "year": 2022,
     "external_positions": ["Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "region": ["Bilgewater"],
+    "gender": ["Female"]
   },
   {
     "id": 897,
@@ -1845,7 +2012,8 @@
     "year": 2022,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Male"]
   },
   {
     "id": 901,
@@ -1856,7 +2024,8 @@
     "year": 2024,
     "external_positions": ["Top", "Middle", "Bottom"],
     "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "region": ["Noxus"],
+    "gender": ["Male"]
   },
   {
     "id": 902,
@@ -1867,7 +2036,8 @@
     "year": 2023,
     "external_positions": ["Support"],
     "adaptivetype": "Magic",
-    "region": ["Ixtal"]
+    "region": ["Ixtal"],
+    "gender": ["Male"]
   },
   {
     "id": 904,
@@ -1878,7 +2048,8 @@
     "year": 2025,
     "external_positions": ["Top"],
     "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "region": ["Runeterra"],
+    "gender": ["Male"]
   },
   {
     "id": 910,
@@ -1889,7 +2060,8 @@
     "year": 2023,
     "external_positions": ["Middle", "Support"],
     "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "region": ["Ionia"],
+    "gender": ["Male"]
   },
   {
     "id": 950,
@@ -1900,6 +2072,7 @@
     "year": 2023,
     "external_positions": ["Middle"],
     "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "region": ["Shurima"],
+    "gender": ["Female"]
   }
 ]

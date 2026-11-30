@@ -7,14 +7,14 @@ function mergeChampionGenders() {
 
   const championData = JSON.parse(
     fs.readFileSync(
-      path.join(__dirname, "../data/processed/champions.json"),
+      path.join(__dirname, "../data/processed/champions-incomplete.json"),
       "utf-8",
     ),
   );
 
   const genderData = JSON.parse(
     fs.readFileSync(
-      path.join(__dirname, "../data/raw/champions_gender.json"),
+      path.join(__dirname, "../data/raw/champions-gender.json"),
       "utf-8",
     ),
   );
@@ -31,7 +31,7 @@ function mergeChampionGenders() {
   });
 
   fs.writeFileSync(
-    path.join(__dirname, "../data/processed/champions-complete.json"),
+    path.join(__dirname, "../data/processed/champions.json"),
     JSON.stringify(processedChampionData, null, 2),
     "utf-8",
   );

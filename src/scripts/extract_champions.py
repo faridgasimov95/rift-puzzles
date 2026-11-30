@@ -185,8 +185,8 @@ missing_region_champs.sort(key=lambda c: c)
 out_dir = BASE_DIR / "../data/processed"
 out_dir.mkdir(parents=True, exist_ok=True)
 
-out_path = out_dir / "champions.json"
-missing_path = out_dir / "champions_without_region.json"
+out_path = out_dir / "champions-incomplete.json"
+missing_path = out_dir / "champions-without-region.json"
 
 out_path.write_text(json.dumps(champs, indent=2, ensure_ascii=False), encoding="utf-8")
 missing_path.write_text(json.dumps(missing_region_champs, indent=2, ensure_ascii=False), encoding="utf-8")
