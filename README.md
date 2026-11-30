@@ -1,32 +1,41 @@
-# React + TypeScript + Vite
+# Rift Puzzles
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A fan-made collection of daily League of Legends puzzle games, built as a portfolio and community project.
 
-Currently, two official plugins are available:
+## Games
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Game              | Path               | Status      |
+| ----------------- | ------------------ | ----------- |
+| Champdle          | `/champdle`        | In progress |
+| Rift Links        | `/rift-links`      | Planned     |
+| Ability Guesser   | `/ability-guesser` | Planned     |
+| Sound of the Rift | `/rift-sound`      | Planned     |
+| The Shopkeeper    | `/shopkeeper`      | Planned     |
+| League of Quotes  | `/quotes`          | Planned     |
 
-## React Compiler
+## Getting started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Built with Vite, React, TypeScript, Tailwind v4 and React Router v7.
+
+## Regenerating the champion data
+
+1. Copy the latest `Module:ChampionData/data` from the League of Legends Wiki into `src/data/raw/ChampionData.lua`.
+2. Run `src/scripts/extract_champions.py` to produce `src/data/processed/champions-incomplete.json`.
+3. Check `src/data/processed/champions-without-region.json` to know which regions should be added manually to `src/data/processed/champions-incomplete.json`.
+4. Run `node src/scripts/merge-gender.js` to combine it with the hand-kept gender data. It fails if any champion is missing a field.
+5. Check that the output `src/data/processed/champions.json` has the right number of champions.
+
+## Data sources
+
+Champion data (class, resource, range type, adaptive type, release year and positions) comes from the [League of Legends Wiki](https://wiki.leagueoflegends.com) and is used under the [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) license. The data file in this repository is shared under the same license.
+
+Gender and region were added by hand by the author.
+
+## Disclaimer
+
+Rift Puzzles is an unofficial fan project and is not affiliated with Riot Games. League of Legends and all related names and assets are property of Riot Games, Inc.
