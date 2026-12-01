@@ -116,26 +116,7 @@ def parse_lua(src: str):
     return {}
 
 
-def build_champion_regions(lore_path: Path) -> dict[str, list[str]]:
-    if not lore_path.exists():
-        return {}
-    lore_data = parse_lua(lore_path.read_text(encoding="utf-8"))
-    regions_by_champ: dict[str, list[str]] = {}
 
-    for region_key, region_info in lore_data.items():
-        if not isinstance(region_info, dict):
-            continue
-        region_list = region_info.get("region")
-        region_name = region_list[0] if isinstance(region_list, list) and region_list else region_key
-        starring = region_info.get("starring")
-        if isinstance(starring, list):
-            for champ_name in starring:
-                if isinstance(champ_name, str):
-                    bucket = regions_by_champ.setdefault(champ_name, [])
-                    if region_name not in bucket:
-                        bucket.append(region_name)
-
-    return regions_by_champ
 
 
 champ_path = BASE_DIR / "../data/raw/ChampionData.lua"
@@ -143,10 +124,8 @@ if not champ_path.exists():
     raise FileNotFoundError(f"Missing ChampionData.lua at {champ_path}")
 
 raw_champs = parse_lua(champ_path.read_text(encoding="utf-8"))
-regions_by_champ = build_champion_regions(BASE_DIR / "../data/raw/ChampionDataLore.lua")
 
 champs = []
-missing_region_champs = []
 
 for champ_name, champ_data in raw_champs.items():
     if not isinstance(champ_data, dict):
@@ -162,8 +141,6 @@ for champ_name, champ_data in raw_champs.items():
     raw_positions = champ_data.get("external_positions")
     external_positions = raw_positions if isinstance(raw_positions, list) else ([raw_positions] if raw_positions else [])
 
-    regions = regions_by_champ.get(champ_name, [])
-
     entry = {
         "id": champ_id,
         "name": champ_name,
@@ -173,23 +150,16 @@ for champ_name, champ_data in raw_champs.items():
         "year": year,
         "external_positions": external_positions,
         "adaptivetype": champ_data.get("adaptivetype"),
-        "region": regions,
     }
     champs.append(entry)
-    if not regions:
-        missing_region_champs.append(entry.get("name"))
 
 champs.sort(key=lambda c: c["id"])
-missing_region_champs.sort(key=lambda c: c)
 
 out_dir = BASE_DIR / "../data/processed"
 out_dir.mkdir(parents=True, exist_ok=True)
 
 out_path = out_dir / "champions-incomplete.json"
-missing_path = out_dir / "champions-without-region.json"
 
 out_path.write_text(json.dumps(champs, indent=2, ensure_ascii=False), encoding="utf-8")
-missing_path.write_text(json.dumps(missing_region_champs, indent=2, ensure_ascii=False), encoding="utf-8")
 
 print(f"Saved {len(champs)} champions to {out_path}")
-print(f"Saved {len(missing_region_champs)} champions without region to {missing_path}")

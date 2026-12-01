@@ -7,8 +7,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 2,
@@ -18,8 +17,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 3,
@@ -29,8 +27,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 4,
@@ -40,8 +37,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Top", "Middle", "Bottom"],
-    "adaptivetype": "Magic",
-    "region": ["Bilgewater"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 5,
@@ -51,8 +47,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 6,
@@ -62,8 +57,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 7,
@@ -73,8 +67,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 8,
@@ -84,8 +77,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Top", "Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 9,
@@ -95,8 +87,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 10,
@@ -106,8 +97,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 11,
@@ -117,8 +107,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 12,
@@ -128,8 +117,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 13,
@@ -139,8 +127,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 14,
@@ -150,8 +137,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 15,
@@ -161,8 +147,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 16,
@@ -172,8 +157,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Targon"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 17,
@@ -183,8 +167,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Top", "Jungle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Bandle City"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 18,
@@ -194,8 +177,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Middle", "Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Bandle City"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 19,
@@ -205,8 +187,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 20,
@@ -216,8 +197,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 21,
@@ -227,8 +207,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 22,
@@ -238,8 +217,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Bottom", "Support"],
-    "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 23,
@@ -249,8 +227,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 24,
@@ -260,8 +237,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 25,
@@ -271,8 +247,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Support", "Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 26,
@@ -282,8 +257,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 27,
@@ -293,8 +267,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top"],
-    "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 28,
@@ -304,8 +277,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 29,
@@ -315,8 +287,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Bottom", "Support"],
-    "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 30,
@@ -326,8 +297,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Magic",
-    "region": ["Shadow Isles"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 31,
@@ -337,8 +307,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top"],
-    "adaptivetype": "Magic",
-    "region": ["Void"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 32,
@@ -348,8 +317,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Jungle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Shurima"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 33,
@@ -359,8 +327,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 34,
@@ -370,8 +337,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 35,
@@ -381,8 +347,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Jungle", "Support"],
-    "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 36,
@@ -392,8 +357,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 37,
@@ -403,8 +367,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 38,
@@ -414,8 +377,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Void"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 39,
@@ -425,8 +387,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Top", "Middle"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 40,
@@ -436,8 +397,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 41,
@@ -447,8 +407,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 42,
@@ -458,8 +417,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Middle", "Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Bandle City"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 43,
@@ -469,8 +427,7 @@
     "rangetype": "Ranged",
     "year": 2011,
     "external_positions": ["Top", "Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 44,
@@ -480,8 +437,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Middle", "Support"],
-    "adaptivetype": "Physical",
-    "region": ["Targon"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 45,
@@ -491,8 +447,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Bandle City"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 48,
@@ -502,8 +457,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 50,
@@ -513,8 +467,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Middle", "Support", "Bottom"],
-    "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 51,
@@ -524,8 +477,7 @@
     "rangetype": "Ranged",
     "year": 2011,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Piltover"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 53,
@@ -535,8 +487,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Support"],
-    "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 54,
@@ -546,8 +497,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top", "Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Ixtal"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 55,
@@ -557,8 +507,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 56,
@@ -568,8 +517,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 57,
@@ -579,8 +527,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Top", "Jungle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Shadow Isles"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 58,
@@ -590,8 +537,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 59,
@@ -601,8 +547,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 60,
@@ -612,8 +557,7 @@
     "rangetype": "Ranged",
     "year": 2012,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Magic",
-    "region": ["Shadow Isles"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 61,
@@ -623,8 +567,7 @@
     "rangetype": "Ranged",
     "year": 2011,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Piltover"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 62,
@@ -634,8 +577,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 63,
@@ -645,8 +587,7 @@
     "rangetype": "Ranged",
     "year": 2011,
     "external_positions": ["Jungle", "Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 64,
@@ -656,8 +597,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 67,
@@ -667,8 +607,7 @@
     "rangetype": "Ranged",
     "year": 2011,
     "external_positions": ["Top", "Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 68,
@@ -678,8 +617,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Top", "Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Bandle City"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 69,
@@ -689,8 +627,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 72,
@@ -700,8 +637,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Jungle", "Top"],
-    "adaptivetype": "Physical",
-    "region": ["Ixtal"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 74,
@@ -711,8 +647,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Top", "Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Piltover"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 75,
@@ -722,8 +657,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 76,
@@ -733,8 +667,7 @@
     "rangetype": "Ranged",
     "year": 2009,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Magic",
-    "region": ["Ixtal"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 77,
@@ -744,8 +677,7 @@
     "rangetype": "Melee",
     "year": 2009,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 78,
@@ -755,8 +687,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 79,
@@ -766,8 +697,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Top", "Jungle", "Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 80,
@@ -777,8 +707,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Top", "Jungle", "Middle", "Support"],
-    "adaptivetype": "Physical",
-    "region": ["Targon"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 81,
@@ -788,8 +717,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Piltover"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 82,
@@ -799,8 +727,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Top"],
-    "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 83,
@@ -810,8 +737,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Shadow Isles"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 84,
@@ -821,8 +747,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Top", "Middle"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 85,
@@ -832,8 +757,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Top"],
-    "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 86,
@@ -843,8 +767,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 89,
@@ -854,8 +777,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Support"],
-    "adaptivetype": "Physical",
-    "region": ["Targon"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 90,
@@ -865,8 +787,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Void"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 91,
@@ -876,8 +797,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 92,
@@ -887,8 +807,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 96,
@@ -898,8 +817,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Void"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 98,
@@ -909,8 +827,7 @@
     "rangetype": "Melee",
     "year": 2010,
     "external_positions": ["Top", "Support"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 99,
@@ -920,8 +837,7 @@
     "rangetype": "Ranged",
     "year": 2010,
     "external_positions": ["Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 101,
@@ -931,8 +847,7 @@
     "rangetype": "Ranged",
     "year": 2011,
     "external_positions": ["Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Shurima"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 102,
@@ -942,8 +857,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 103,
@@ -953,8 +867,7 @@
     "rangetype": "Ranged",
     "year": 2011,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 104,
@@ -964,8 +877,7 @@
     "rangetype": "Ranged",
     "year": 2011,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 105,
@@ -975,8 +887,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Bilgewater"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 106,
@@ -986,8 +897,7 @@
     "rangetype": "Melee",
     "year": 2011,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 107,
@@ -997,8 +907,7 @@
     "rangetype": "Melee",
     "year": 2012,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Ixtal"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 110,
@@ -1008,8 +917,7 @@
     "rangetype": "Ranged",
     "year": 2012,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 111,
@@ -1019,8 +927,7 @@
     "rangetype": "Melee",
     "year": 2012,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Bilgewater"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 112,
@@ -1030,8 +937,7 @@
     "rangetype": "Ranged",
     "year": 2011,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 113,
@@ -1041,8 +947,7 @@
     "rangetype": "Melee",
     "year": 2012,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 114,
@@ -1052,8 +957,7 @@
     "rangetype": "Melee",
     "year": 2012,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 115,
@@ -1063,8 +967,7 @@
     "rangetype": "Ranged",
     "year": 2012,
     "external_positions": ["Middle", "Bottom"],
-    "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 117,
@@ -1074,8 +977,7 @@
     "rangetype": "Ranged",
     "year": 2012,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Bandle City"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 119,
@@ -1085,8 +987,7 @@
     "rangetype": "Ranged",
     "year": 2012,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 120,
@@ -1096,8 +997,7 @@
     "rangetype": "Melee",
     "year": 2012,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Shadow Isles"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 121,
@@ -1107,8 +1007,7 @@
     "rangetype": "Melee",
     "year": 2012,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Void"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 122,
@@ -1118,8 +1017,7 @@
     "rangetype": "Melee",
     "year": 2012,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 126,
@@ -1129,8 +1027,7 @@
     "rangetype": "Ranged",
     "year": 2012,
     "external_positions": ["Top", "Middle"],
-    "adaptivetype": "Physical",
-    "region": ["Piltover"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 127,
@@ -1140,8 +1037,7 @@
     "rangetype": "Ranged",
     "year": 2013,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 131,
@@ -1151,8 +1047,7 @@
     "rangetype": "Melee",
     "year": 2012,
     "external_positions": ["Jungle", "Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Targon"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 133,
@@ -1162,8 +1057,7 @@
     "rangetype": "Ranged",
     "year": 2013,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 134,
@@ -1173,8 +1067,7 @@
     "rangetype": "Ranged",
     "year": 2012,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 136,
@@ -1184,8 +1077,7 @@
     "rangetype": "Ranged",
     "year": 2016,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Targon"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 141,
@@ -1195,8 +1087,7 @@
     "rangetype": "Melee",
     "year": 2017,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 142,
@@ -1206,8 +1097,7 @@
     "rangetype": "Ranged",
     "year": 2017,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Targon"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 143,
@@ -1217,8 +1107,7 @@
     "rangetype": "Ranged",
     "year": 2012,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Ixtal"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 145,
@@ -1228,8 +1117,7 @@
     "rangetype": "Ranged",
     "year": 2018,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Magic",
-    "region": ["Void"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 147,
@@ -1239,8 +1127,7 @@
     "rangetype": "Ranged",
     "year": 2020,
     "external_positions": ["Bottom", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Piltover"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 150,
@@ -1250,8 +1137,7 @@
     "rangetype": "Ranged",
     "year": 2014,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 154,
@@ -1261,8 +1147,7 @@
     "rangetype": "Melee",
     "year": 2013,
     "external_positions": ["Top", "Jungle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 157,
@@ -1272,8 +1157,7 @@
     "rangetype": "Melee",
     "year": 2013,
     "external_positions": ["Top", "Middle", "Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 161,
@@ -1283,8 +1167,7 @@
     "rangetype": "Ranged",
     "year": 2014,
     "external_positions": ["Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Void"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 163,
@@ -1294,8 +1177,7 @@
     "rangetype": "Ranged",
     "year": 2016,
     "external_positions": ["Jungle", "Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Shurima"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 164,
@@ -1305,8 +1187,7 @@
     "rangetype": "Melee",
     "year": 2016,
     "external_positions": ["Top", "Support"],
-    "adaptivetype": "Physical",
-    "region": ["Piltover"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 166,
@@ -1316,8 +1197,7 @@
     "rangetype": "Ranged",
     "year": 2021,
     "external_positions": ["Middle"],
-    "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 200,
@@ -1327,8 +1207,7 @@
     "rangetype": "Melee",
     "year": 2022,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Void"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 201,
@@ -1338,8 +1217,7 @@
     "rangetype": "Melee",
     "year": 2014,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 202,
@@ -1349,8 +1227,7 @@
     "rangetype": "Ranged",
     "year": 2016,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 203,
@@ -1360,8 +1237,7 @@
     "rangetype": "Ranged",
     "year": 2015,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 221,
@@ -1371,8 +1247,7 @@
     "rangetype": "Ranged",
     "year": 2022,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 222,
@@ -1382,8 +1257,7 @@
     "rangetype": "Ranged",
     "year": 2013,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Zaun"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 223,
@@ -1393,8 +1267,7 @@
     "rangetype": "Melee",
     "year": 2015,
     "external_positions": ["Top", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 233,
@@ -1404,8 +1277,7 @@
     "rangetype": "Melee",
     "year": 2023,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 234,
@@ -1415,8 +1287,7 @@
     "rangetype": "Melee",
     "year": 2021,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Shadow Isles"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 235,
@@ -1426,8 +1297,7 @@
     "rangetype": "Ranged",
     "year": 2019,
     "external_positions": ["Bottom", "Support"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 236,
@@ -1437,8 +1307,7 @@
     "rangetype": "Ranged",
     "year": 2013,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Demacia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 238,
@@ -1448,8 +1317,7 @@
     "rangetype": "Melee",
     "year": 2012,
     "external_positions": ["Jungle", "Middle"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 240,
@@ -1459,8 +1327,7 @@
     "rangetype": "Melee",
     "year": 2016,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 245,
@@ -1470,8 +1337,7 @@
     "rangetype": "Melee",
     "year": 2015,
     "external_positions": ["Jungle", "Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 246,
@@ -1481,8 +1347,7 @@
     "rangetype": "Melee",
     "year": 2019,
     "external_positions": ["Middle"],
-    "adaptivetype": "Physical",
-    "region": ["Ixtal"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 254,
@@ -1492,8 +1357,7 @@
     "rangetype": "Melee",
     "year": 2012,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Piltover"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 266,
@@ -1503,8 +1367,7 @@
     "rangetype": "Melee",
     "year": 2013,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 267,
@@ -1514,8 +1377,7 @@
     "rangetype": "Ranged",
     "year": 2012,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 268,
@@ -1525,8 +1387,7 @@
     "rangetype": "Ranged",
     "year": 2014,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Shurima"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 350,
@@ -1536,8 +1397,7 @@
     "rangetype": "Ranged",
     "year": 2019,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Bandle City"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 360,
@@ -1547,8 +1407,7 @@
     "rangetype": "Ranged",
     "year": 2020,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 412,
@@ -1558,8 +1417,7 @@
     "rangetype": "Ranged",
     "year": 2013,
     "external_positions": ["Support"],
-    "adaptivetype": "Physical",
-    "region": ["Shadow Isles"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 420,
@@ -1569,8 +1427,7 @@
     "rangetype": "Melee",
     "year": 2015,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 421,
@@ -1580,8 +1437,7 @@
     "rangetype": "Melee",
     "year": 2014,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Void"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 427,
@@ -1591,8 +1447,7 @@
     "rangetype": "Ranged",
     "year": 2016,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 429,
@@ -1602,8 +1457,7 @@
     "rangetype": "Ranged",
     "year": 2014,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Shadow Isles"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 432,
@@ -1613,8 +1467,7 @@
     "rangetype": "Ranged",
     "year": 2015,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Runeterra"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 497,
@@ -1624,8 +1477,7 @@
     "rangetype": "Melee",
     "year": 2017,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 498,
@@ -1635,8 +1487,7 @@
     "rangetype": "Ranged",
     "year": 2017,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 516,
@@ -1646,8 +1497,7 @@
     "rangetype": "Melee",
     "year": 2017,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Freljord"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 517,
@@ -1657,8 +1507,7 @@
     "rangetype": "Melee",
     "year": 2019,
     "external_positions": ["Top", "Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 518,
@@ -1668,8 +1517,7 @@
     "rangetype": "Ranged",
     "year": 2018,
     "external_positions": ["Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Ixtal"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 523,
@@ -1679,8 +1527,7 @@
     "rangetype": "Ranged",
     "year": 2019,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Targon"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 526,
@@ -1690,8 +1537,7 @@
     "rangetype": "Melee",
     "year": 2020,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 555,
@@ -1701,8 +1547,7 @@
     "rangetype": "Melee",
     "year": 2018,
     "external_positions": ["Support"],
-    "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 711,
@@ -1712,8 +1557,7 @@
     "rangetype": "Ranged",
     "year": 2021,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Shadow Isles"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 777,
@@ -1723,8 +1567,7 @@
     "rangetype": "Melee",
     "year": 2020,
     "external_positions": ["Top", "Middle"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 799,
@@ -1734,8 +1577,7 @@
     "rangetype": "Melee",
     "year": 2024,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 800,
@@ -1745,8 +1587,7 @@
     "rangetype": "Ranged",
     "year": 2025,
     "external_positions": ["Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Noxus"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 804,
@@ -1756,8 +1597,7 @@
     "rangetype": "Ranged",
     "year": 2025,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 805,
@@ -1767,8 +1607,7 @@
     "rangetype": "Melee",
     "year": 2026,
     "external_positions": ["Middle"],
-    "adaptivetype": "Magic",
-    "region": ["Demacia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 875,
@@ -1778,8 +1617,7 @@
     "rangetype": "Melee",
     "year": 2020,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Ionia"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 876,
@@ -1789,8 +1627,7 @@
     "rangetype": "Melee",
     "year": 2020,
     "external_positions": ["Jungle"],
-    "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 887,
@@ -1800,8 +1637,7 @@
     "rangetype": "Melee",
     "year": 2021,
     "external_positions": ["Top", "Jungle"],
-    "adaptivetype": "Magic",
-    "region": ["Shadow Isles"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 888,
@@ -1811,8 +1647,7 @@
     "rangetype": "Ranged",
     "year": 2022,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Zaun"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 893,
@@ -1822,8 +1657,7 @@
     "rangetype": "Ranged",
     "year": 2024,
     "external_positions": ["Middle", "Top"],
-    "adaptivetype": "Magic",
-    "region": ["Freljord"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 895,
@@ -1833,8 +1667,7 @@
     "rangetype": "Melee",
     "year": 2022,
     "external_positions": ["Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Bilgewater"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 897,
@@ -1844,8 +1677,7 @@
     "rangetype": "Melee",
     "year": 2022,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 901,
@@ -1855,8 +1687,7 @@
     "rangetype": "Ranged",
     "year": 2024,
     "external_positions": ["Top", "Middle", "Bottom"],
-    "adaptivetype": "Physical",
-    "region": ["Noxus"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 902,
@@ -1866,8 +1697,7 @@
     "rangetype": "Ranged",
     "year": 2023,
     "external_positions": ["Support"],
-    "adaptivetype": "Magic",
-    "region": ["Ixtal"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 904,
@@ -1877,8 +1707,7 @@
     "rangetype": "Melee",
     "year": 2025,
     "external_positions": ["Top"],
-    "adaptivetype": "Physical",
-    "region": ["Runeterra"]
+    "adaptivetype": "Physical"
   },
   {
     "id": 910,
@@ -1888,8 +1717,7 @@
     "rangetype": "Ranged",
     "year": 2023,
     "external_positions": ["Middle", "Support"],
-    "adaptivetype": "Magic",
-    "region": ["Ionia"]
+    "adaptivetype": "Magic"
   },
   {
     "id": 950,
@@ -1899,7 +1727,6 @@
     "rangetype": "Melee",
     "year": 2023,
     "external_positions": ["Middle"],
-    "adaptivetype": "Physical",
-    "region": ["Shurima"]
+    "adaptivetype": "Physical"
   }
 ]

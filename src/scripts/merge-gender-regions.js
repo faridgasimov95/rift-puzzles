@@ -2,7 +2,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 
-function mergeChampionGenders() {
+function mergeChampionGendersRegions() {
   const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
   const championData = JSON.parse(
@@ -14,7 +14,14 @@ function mergeChampionGenders() {
 
   const genderData = JSON.parse(
     fs.readFileSync(
-      path.join(__dirname, "../data/raw/champions-gender.json"),
+      path.join(__dirname, "../data/raw/champion-genders.json"),
+      "utf-8",
+    ),
+  );
+
+  const regionData = JSON.parse(
+    fs.readFileSync(
+      path.join(__dirname, "../data/raw/champion-regions.json"),
       "utf-8",
     ),
   );
@@ -22,12 +29,18 @@ function mergeChampionGenders() {
   const processedChampionData = championData.map((c) => {
     const championID = c.id;
     const gender = genderData[championID];
+    const regions = regionData[championID];
     if (!gender || gender.length < 1) {
       throw new Error(
         "No gender for the given ID: " + championID + ". Champion: " + c.name,
       );
     }
-    return { ...c, gender: gender };
+    if (!regions || regions.length < 1) {
+      throw new Error(
+        "No regions for the given ID: " + championID + ". Champion: " + c.name,
+      );
+    }
+    return { ...c, gender: gender, region: regions };
   });
 
   fs.writeFileSync(
@@ -37,4 +50,4 @@ function mergeChampionGenders() {
   );
 }
 
-mergeChampionGenders();
+mergeChampionGendersRegions();
