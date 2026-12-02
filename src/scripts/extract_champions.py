@@ -3,6 +3,13 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 
+POSITION_MAP = {
+    "Top": "TOP",
+    "Jungle": "JGL",
+    "Middle": "MID",
+    "Bottom": "BOT",
+    "Support": "SUP",
+}
 
 def parse_lua(src: str):
     n, i = len(src), 0
@@ -116,9 +123,6 @@ def parse_lua(src: str):
     return {}
 
 
-
-
-
 champ_path = BASE_DIR / "../data/raw/ChampionData.lua"
 if not champ_path.exists():
     raise FileNotFoundError(f"Missing ChampionData.lua at {champ_path}")
@@ -139,7 +143,8 @@ for champ_name, champ_data in raw_champs.items():
     year = int(raw_date[:4]) if isinstance(raw_date, str) and len(raw_date) >= 4 and raw_date[:4].isdigit() else None
 
     raw_positions = champ_data.get("external_positions")
-    external_positions = raw_positions if isinstance(raw_positions, list) else ([raw_positions] if raw_positions else [])
+    pos_list = raw_positions if isinstance(raw_positions, list) else ([raw_positions] if raw_positions else [])
+    external_positions = [POSITION_MAP.get(p, p) for p in pos_list]
 
     entry = {
         "id": champ_id,

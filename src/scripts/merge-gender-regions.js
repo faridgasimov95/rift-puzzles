@@ -40,7 +40,7 @@ function mergeChampionGendersRegions() {
         "No regions for the given ID: " + championID + ". Champion: " + c.name,
       );
     }
-    return { ...c, gender: gender, region: regions };
+    return { ...c, gender: gender, regions: regions };
   });
 
   fs.writeFileSync(
