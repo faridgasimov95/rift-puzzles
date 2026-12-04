@@ -4,11 +4,11 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 
 POSITION_MAP = {
-    "Top": "TOP",
-    "Jungle": "JGL",
-    "Middle": "MID",
-    "Bottom": "BOT",
-    "Support": "SUP",
+    "Top": "Top",
+    "Jungle": "Jgl",
+    "Middle": "Mid",
+    "Bottom": "Bot",
+    "Support": "Sup",
 }
 
 def parse_lua(src: str):
@@ -153,7 +153,7 @@ for champ_name, champ_data in raw_champs.items():
         "resource": champ_data.get("resource"),
         "rangetype": champ_data.get("rangetype"),
         "year": year,
-        "external_positions": external_positions,
+        "roles": external_positions,
         "adaptivetype": champ_data.get("adaptivetype"),
     }
     champs.append(entry)
