@@ -26,10 +26,18 @@ function mergeChampionGendersRegions() {
     ),
   );
 
+  const rangetypeData = JSON.parse(
+    fs.readFileSync(
+      path.join(__dirname, "../data/raw/champion-rangetype.json"),
+      "utf-8",
+    ),
+  );
+
   const processedChampionData = championData.map((c) => {
     const championID = c.id;
     const gender = genderData[championID];
     const regions = regionData[championID];
+    const rangetype = rangetypeData[championID] ?? c.rangetype;
     if (!gender || gender.length < 1) {
       throw new Error(
         "No gender for the given ID: " + championID + ". Champion: " + c.name,
@@ -40,7 +48,15 @@ function mergeChampionGendersRegions() {
         "No regions for the given ID: " + championID + ". Champion: " + c.name,
       );
     }
-    return { ...c, gender: gender, regions: regions };
+    if (!rangetype || rangetype.length < 1) {
+      throw new Error(
+        "No range type for the given ID: " +
+          championID +
+          ". Champion: " +
+          c.name,
+      );
+    }
+    return { ...c, gender: gender, regions: regions, rangetype: rangetype };
   });
 
   fs.writeFileSync(

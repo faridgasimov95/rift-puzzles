@@ -4,2842 +4,2075 @@
     "name": "Annie",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 2,
     "name": "Olaf",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 3,
     "name": "Galio",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 4,
     "name": "Twisted Fate",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Top",
-      "Mid",
-      "Bot"
-    ],
+    "roles": ["Top", "Mid", "Bot"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Bilgewater"
-    ]
+    "regions": ["Bilgewater"]
   },
   {
     "id": 5,
     "name": "Xin Zhao",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 6,
     "name": "Urgot",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 7,
     "name": "LeBlanc",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 8,
     "name": "Vladimir",
     "herotype": "Mage",
     "resource": "Crimson Rush",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Top",
-      "Mid"
-    ],
+    "roles": ["Top", "Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 9,
     "name": "Fiddlesticks",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Magic",
     "gender": "Other",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 10,
     "name": "Kayle",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 11,
     "name": "Master Yi",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 12,
     "name": "Alistar",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 13,
     "name": "Ryze",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 14,
     "name": "Sion",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 15,
     "name": "Sivir",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   },
   {
     "id": 16,
     "name": "Soraka",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Targon"
-    ]
+    "regions": ["Targon"]
   },
   {
     "id": 17,
     "name": "Teemo",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Top",
-      "Jgl",
-      "Sup"
-    ],
+    "roles": ["Top", "Jgl", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Bandle City"
-    ]
+    "regions": ["Bandle City"]
   },
   {
     "id": 18,
     "name": "Tristana",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Mid",
-      "Bot"
-    ],
+    "roles": ["Mid", "Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Bandle City"
-    ]
+    "regions": ["Bandle City"]
   },
   {
     "id": 19,
     "name": "Warwick",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 20,
     "name": "Nunu & Willump",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 21,
     "name": "Miss Fortune",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Bilgewater"
-    ]
+    "regions": ["Bilgewater"]
   },
   {
     "id": 22,
     "name": "Ashe",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Bot",
-      "Sup"
-    ],
+    "roles": ["Bot", "Sup"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 23,
     "name": "Tryndamere",
     "herotype": "Fighter",
     "resource": "Fury",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 24,
     "name": "Jax",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 25,
     "name": "Morgana",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Sup",
-      "Mid"
-    ],
+    "roles": ["Sup", "Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 26,
     "name": "Zilean",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 27,
     "name": "Singed",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 28,
     "name": "Evelynn",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 29,
     "name": "Twitch",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Bot",
-      "Sup"
-    ],
+    "roles": ["Bot", "Sup"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 30,
     "name": "Karthus",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Shadow Isles"
-    ]
+    "regions": ["Shadow Isles"]
   },
   {
     "id": 31,
     "name": "Cho'Gath",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Magic",
     "gender": "Other",
-    "regions": [
-      "Void"
-    ]
+    "regions": ["Void"]
   },
   {
     "id": 32,
     "name": "Amumu",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Jgl",
-      "Sup"
-    ],
+    "roles": ["Jgl", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   },
   {
     "id": 33,
     "name": "Rammus",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   },
   {
     "id": 34,
     "name": "Anivia",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 35,
     "name": "Shaco",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Jgl",
-      "Sup"
-    ],
+    "roles": ["Jgl", "Sup"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 36,
     "name": "Dr. Mundo",
     "herotype": "Tank",
     "resource": "Health",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 37,
     "name": "Sona",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 38,
     "name": "Kassadin",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Void"
-    ]
+    "regions": ["Void"]
   },
   {
     "id": 39,
     "name": "Irelia",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Top",
-      "Mid"
-    ],
+    "roles": ["Top", "Mid"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 40,
     "name": "Janna",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 41,
     "name": "Gangplank",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Bilgewater"
-    ]
+    "regions": ["Bilgewater"]
   },
   {
     "id": 42,
     "name": "Corki",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Mid",
-      "Bot"
-    ],
+    "roles": ["Mid", "Bot"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Bandle City"
-    ]
+    "regions": ["Bandle City"]
   },
   {
     "id": 43,
     "name": "Karma",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2011,
-    "roles": [
-      "Top",
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Top", "Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 44,
     "name": "Taric",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Mid", "Sup"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Targon"
-    ]
+    "regions": ["Targon"]
   },
   {
     "id": 45,
     "name": "Veigar",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Bandle City"
-    ]
+    "regions": ["Bandle City"]
   },
   {
     "id": 48,
     "name": "Trundle",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 50,
     "name": "Swain",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Mid",
-      "Sup",
-      "Bot"
-    ],
+    "roles": ["Mid", "Sup", "Bot"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 51,
     "name": "Caitlyn",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2011,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Piltover"
-    ]
+    "regions": ["Piltover"]
   },
   {
     "id": 53,
     "name": "Blitzcrank",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Physical",
     "gender": "Other",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 54,
     "name": "Malphite",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top",
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Top", "Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Ixtal"
-    ]
+    "regions": ["Ixtal"]
   },
   {
     "id": 55,
     "name": "Katarina",
     "herotype": "Assassin",
     "resource": "None",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 56,
     "name": "Nocturne",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Other",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 57,
     "name": "Maokai",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Top",
-      "Jgl",
-      "Sup"
-    ],
+    "roles": ["Top", "Jgl", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Shadow Isles"
-    ]
+    "regions": ["Shadow Isles"]
   },
   {
     "id": 58,
     "name": "Renekton",
     "herotype": "Fighter",
     "resource": "Fury",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   },
   {
     "id": 59,
     "name": "Jarvan IV",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 60,
     "name": "Elise",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Melee", "Ranged"],
     "year": 2012,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Shadow Isles"
-    ]
+    "regions": ["Shadow Isles"]
   },
   {
     "id": 61,
     "name": "Orianna",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2011,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Piltover"
-    ]
+    "regions": ["Piltover"]
   },
   {
     "id": 62,
     "name": "Wukong",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 63,
     "name": "Brand",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2011,
-    "roles": [
-      "Jgl",
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Jgl", "Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 64,
     "name": "Lee Sin",
     "herotype": "Fighter",
     "resource": "Energy",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 67,
     "name": "Vayne",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2011,
-    "roles": [
-      "Top",
-      "Bot"
-    ],
+    "roles": ["Top", "Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 68,
     "name": "Rumble",
     "herotype": "Fighter",
     "resource": "Heat",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Top",
-      "Mid"
-    ],
+    "roles": ["Top", "Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Bandle City"
-    ]
+    "regions": ["Bandle City"]
   },
   {
     "id": 69,
     "name": "Cassiopeia",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 72,
     "name": "Skarner",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Jgl",
-      "Top"
-    ],
+    "roles": ["Jgl", "Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ixtal"
-    ]
+    "regions": ["Ixtal"]
   },
   {
     "id": 74,
     "name": "Heimerdinger",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2009,
-    "roles": [
-      "Top",
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Top", "Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Piltover"
-    ]
+    "regions": ["Piltover"]
   },
   {
     "id": 75,
     "name": "Nasus",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   },
   {
     "id": 76,
     "name": "Nidalee",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Melee", "Ranged"],
     "year": 2009,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Ixtal"
-    ]
+    "regions": ["Ixtal"]
   },
   {
     "id": 77,
     "name": "Udyr",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2009,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 78,
     "name": "Poppy",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 79,
     "name": "Gragas",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Top",
-      "Jgl",
-      "Mid"
-    ],
+    "roles": ["Top", "Jgl", "Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 80,
     "name": "Pantheon",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Top",
-      "Jgl",
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Top", "Jgl", "Mid", "Sup"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Targon"
-    ]
+    "regions": ["Targon"]
   },
   {
     "id": 81,
     "name": "Ezreal",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Piltover"
-    ]
+    "regions": ["Piltover"]
   },
   {
     "id": 82,
     "name": "Mordekaiser",
     "herotype": "Fighter",
     "resource": "Shield",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 83,
     "name": "Yorick",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Shadow Isles"
-    ]
+    "regions": ["Shadow Isles"]
   },
   {
     "id": 84,
     "name": "Akali",
     "herotype": "Assassin",
     "resource": "Energy",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Top",
-      "Mid"
-    ],
+    "roles": ["Top", "Mid"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 85,
     "name": "Kennen",
     "herotype": "Mage",
     "resource": "Energy",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 86,
     "name": "Garen",
     "herotype": "Fighter",
     "resource": "None",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 89,
     "name": "Leona",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Targon"
-    ]
+    "regions": ["Targon"]
   },
   {
     "id": 90,
     "name": "Malzahar",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Void"
-    ]
+    "regions": ["Void"]
   },
   {
     "id": 91,
     "name": "Talon",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 92,
     "name": "Riven",
     "herotype": "Fighter",
     "resource": "None",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 96,
     "name": "Kog'Maw",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Other",
-    "regions": [
-      "Void"
-    ]
+    "regions": ["Void"]
   },
   {
     "id": 98,
     "name": "Shen",
     "herotype": "Tank",
     "resource": "Energy",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2010,
-    "roles": [
-      "Top",
-      "Sup"
-    ],
+    "roles": ["Top", "Sup"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 99,
     "name": "Lux",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2010,
-    "roles": [
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 101,
     "name": "Xerath",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2011,
-    "roles": [
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   },
   {
     "id": 102,
     "name": "Shyvana",
     "herotype": "Fighter",
     "resource": "Fury",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 103,
     "name": "Ahri",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2011,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 104,
     "name": "Graves",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2011,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Bilgewater"
-    ]
+    "regions": ["Bilgewater"]
   },
   {
     "id": 105,
     "name": "Fizz",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Bilgewater"
-    ]
+    "regions": ["Bilgewater"]
   },
   {
     "id": 106,
     "name": "Volibear",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2011,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 107,
     "name": "Rengar",
     "herotype": "Assassin",
     "resource": "Ferocity",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2012,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ixtal"
-    ]
+    "regions": ["Ixtal"]
   },
   {
     "id": 110,
     "name": "Varus",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2012,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 111,
     "name": "Nautilus",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2012,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Bilgewater"
-    ]
+    "regions": ["Bilgewater"]
   },
   {
     "id": 112,
     "name": "Viktor",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2011,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 113,
     "name": "Sejuani",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2012,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 114,
     "name": "Fiora",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2012,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 115,
     "name": "Ziggs",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2012,
-    "roles": [
-      "Mid",
-      "Bot"
-    ],
+    "roles": ["Mid", "Bot"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 117,
     "name": "Lulu",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2012,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Bandle City"
-    ]
+    "regions": ["Bandle City"]
   },
   {
     "id": 119,
     "name": "Draven",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2012,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 120,
     "name": "Hecarim",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2012,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Shadow Isles"
-    ]
+    "regions": ["Shadow Isles"]
   },
   {
     "id": 121,
     "name": "Kha'Zix",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2012,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Other",
-    "regions": [
-      "Void"
-    ]
+    "regions": ["Void"]
   },
   {
     "id": 122,
     "name": "Darius",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2012,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 126,
     "name": "Jayce",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Melee", "Ranged"],
     "year": 2012,
-    "roles": [
-      "Top",
-      "Mid"
-    ],
+    "roles": ["Top", "Mid"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Piltover"
-    ]
+    "regions": ["Piltover"]
   },
   {
     "id": 127,
     "name": "Lissandra",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2013,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 131,
     "name": "Diana",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2012,
-    "roles": [
-      "Jgl",
-      "Mid"
-    ],
+    "roles": ["Jgl", "Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Targon"
-    ]
+    "regions": ["Targon"]
   },
   {
     "id": 133,
     "name": "Quinn",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2013,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 134,
     "name": "Syndra",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2012,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 136,
     "name": "Aurelion Sol",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2016,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Targon"
-    ]
+    "regions": ["Targon"]
   },
   {
     "id": 141,
     "name": "Kayn",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2017,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 142,
     "name": "Zoe",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2017,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Targon"
-    ]
+    "regions": ["Targon"]
   },
   {
     "id": 143,
     "name": "Zyra",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2012,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Ixtal"
-    ]
+    "regions": ["Ixtal"]
   },
   {
     "id": 145,
     "name": "Kai'Sa",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2018,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Void"
-    ]
+    "regions": ["Void"]
   },
   {
     "id": 147,
     "name": "Seraphine",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2020,
-    "roles": [
-      "Bot",
-      "Sup"
-    ],
+    "roles": ["Bot", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Piltover"
-    ]
+    "regions": ["Piltover"]
   },
   {
     "id": 150,
     "name": "Gnar",
     "herotype": "Fighter",
     "resource": "Rage",
-    "rangetype": "Ranged",
+    "rangetype": ["Melee", "Ranged"],
     "year": 2014,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 154,
     "name": "Zac",
     "herotype": "Tank",
     "resource": "Health",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2013,
-    "roles": [
-      "Top",
-      "Jgl",
-      "Sup"
-    ],
+    "roles": ["Top", "Jgl", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 157,
     "name": "Yasuo",
     "herotype": "Fighter",
     "resource": "Flow",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2013,
-    "roles": [
-      "Top",
-      "Mid",
-      "Bot"
-    ],
+    "roles": ["Top", "Mid", "Bot"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 161,
     "name": "Vel'Koz",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2014,
-    "roles": [
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Other",
-    "regions": [
-      "Void"
-    ]
+    "regions": ["Void"]
   },
   {
     "id": 163,
     "name": "Taliyah",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2016,
-    "roles": [
-      "Jgl",
-      "Mid"
-    ],
+    "roles": ["Jgl", "Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   },
   {
     "id": 164,
     "name": "Camille",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2016,
-    "roles": [
-      "Top",
-      "Sup"
-    ],
+    "roles": ["Top", "Sup"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Piltover"
-    ]
+    "regions": ["Piltover"]
   },
   {
     "id": 166,
     "name": "Akshan",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2021,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   },
   {
     "id": 200,
     "name": "Bel'Veth",
     "herotype": "Fighter",
     "resource": "None",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2022,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Void"
-    ]
+    "regions": ["Void"]
   },
   {
     "id": 201,
     "name": "Braum",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2014,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 202,
     "name": "Jhin",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2016,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 203,
     "name": "Kindred",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2015,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Other",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 221,
     "name": "Zeri",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2022,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 222,
     "name": "Jinx",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2013,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 223,
     "name": "Tahm Kench",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2015,
-    "roles": [
-      "Top",
-      "Sup"
-    ],
+    "roles": ["Top", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 233,
     "name": "Briar",
     "herotype": "Fighter",
     "resource": "Frenzy",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2023,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 234,
     "name": "Viego",
     "herotype": "Fighter",
     "resource": "None",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2021,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Shadow Isles"
-    ]
+    "regions": ["Shadow Isles"]
   },
   {
     "id": 235,
     "name": "Senna",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2019,
-    "roles": [
-      "Bot",
-      "Sup"
-    ],
+    "roles": ["Bot", "Sup"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 236,
     "name": "Lucian",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2013,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 238,
     "name": "Zed",
     "herotype": "Assassin",
     "resource": "Energy",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2012,
-    "roles": [
-      "Jgl",
-      "Mid"
-    ],
+    "roles": ["Jgl", "Mid"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 240,
     "name": "Kled",
     "herotype": "Fighter",
     "resource": "Courage",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2016,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 245,
     "name": "Ekko",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2015,
-    "roles": [
-      "Jgl",
-      "Mid"
-    ],
+    "roles": ["Jgl", "Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 246,
     "name": "Qiyana",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2019,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Ixtal"
-    ]
+    "regions": ["Ixtal"]
   },
   {
     "id": 254,
     "name": "Vi",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2012,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Piltover"
-    ]
+    "regions": ["Piltover"]
   },
   {
     "id": 266,
     "name": "Aatrox",
     "herotype": "Fighter",
     "resource": "Blood Well",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2013,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 267,
     "name": "Nami",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2012,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 268,
     "name": "Azir",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2014,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   },
   {
     "id": 350,
     "name": "Yuumi",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2019,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Bandle City"
-    ]
+    "regions": ["Bandle City"]
   },
   {
     "id": 360,
     "name": "Samira",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2020,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 412,
     "name": "Thresh",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2013,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Shadow Isles"
-    ]
+    "regions": ["Shadow Isles"]
   },
   {
     "id": 420,
     "name": "Illaoi",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2015,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Bilgewater"
-    ]
+    "regions": ["Bilgewater"]
   },
   {
     "id": 421,
     "name": "Rek'Sai",
     "herotype": "Fighter",
     "resource": "Fury",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2014,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Void"
-    ]
+    "regions": ["Void"]
   },
   {
     "id": 427,
     "name": "Ivern",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2016,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 429,
     "name": "Kalista",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2014,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Shadow Isles"
-    ]
+    "regions": ["Shadow Isles"]
   },
   {
     "id": 432,
     "name": "Bard",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2015,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 497,
     "name": "Rakan",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2017,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 498,
     "name": "Xayah",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2017,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 516,
     "name": "Ornn",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2017,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 517,
     "name": "Sylas",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2019,
-    "roles": [
-      "Top",
-      "Mid"
-    ],
+    "roles": ["Top", "Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 518,
     "name": "Neeko",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2018,
-    "roles": [
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Ixtal"
-    ]
+    "regions": ["Ixtal"]
   },
   {
     "id": 523,
     "name": "Aphelios",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2019,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Targon"
-    ]
+    "regions": ["Targon"]
   },
   {
     "id": 526,
     "name": "Rell",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2020,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 555,
     "name": "Pyke",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2018,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Bilgewater"
-    ]
+    "regions": ["Bilgewater"]
   },
   {
     "id": 711,
     "name": "Vex",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2021,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Shadow Isles"
-    ]
+    "regions": ["Shadow Isles"]
   },
   {
     "id": 777,
     "name": "Yone",
     "herotype": "Fighter",
     "resource": "Flow",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2020,
-    "roles": [
-      "Top",
-      "Mid"
-    ],
+    "roles": ["Top", "Mid"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 799,
     "name": "Ambessa",
     "herotype": "Fighter",
     "resource": "Energy",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2024,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 800,
     "name": "Mel",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2025,
-    "roles": [
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 804,
     "name": "Yunara",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2025,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 805,
     "name": "Locke",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2026,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Demacia"
-    ]
+    "regions": ["Demacia"]
   },
   {
     "id": 875,
     "name": "Sett",
     "herotype": "Fighter",
     "resource": "Grit",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2020,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 876,
     "name": "Lillia",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2020,
-    "roles": [
-      "Jgl"
-    ],
+    "roles": ["Jgl"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 887,
     "name": "Gwen",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2021,
-    "roles": [
-      "Top",
-      "Jgl"
-    ],
+    "roles": ["Top", "Jgl"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Shadow Isles"
-    ]
+    "regions": ["Shadow Isles"]
   },
   {
     "id": 888,
     "name": "Renata Glasc",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2022,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Zaun"
-    ]
+    "regions": ["Zaun"]
   },
   {
     "id": 893,
     "name": "Aurora",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2024,
-    "roles": [
-      "Mid",
-      "Top"
-    ],
+    "roles": ["Mid", "Top"],
     "adaptivetype": "Magic",
     "gender": "Female",
-    "regions": [
-      "Freljord"
-    ]
+    "regions": ["Freljord"]
   },
   {
     "id": 895,
     "name": "Nilah",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2022,
-    "roles": [
-      "Bot"
-    ],
+    "roles": ["Bot"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Bilgewater"
-    ]
+    "regions": ["Bilgewater"]
   },
   {
     "id": 897,
     "name": "K'Sante",
     "herotype": "Tank",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2022,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   },
   {
     "id": 901,
     "name": "Smolder",
     "herotype": "Marksman",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2024,
-    "roles": [
-      "Top",
-      "Mid",
-      "Bot"
-    ],
+    "roles": ["Top", "Mid", "Bot"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Noxus"
-    ]
+    "regions": ["Noxus"]
   },
   {
     "id": 902,
     "name": "Milio",
     "herotype": "Support",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2023,
-    "roles": [
-      "Sup"
-    ],
+    "roles": ["Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Ixtal"
-    ]
+    "regions": ["Ixtal"]
   },
   {
     "id": 904,
     "name": "Zaahen",
     "herotype": "Fighter",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2025,
-    "roles": [
-      "Top"
-    ],
+    "roles": ["Top"],
     "adaptivetype": "Physical",
     "gender": "Male",
-    "regions": [
-      "Runeterra"
-    ]
+    "regions": ["Runeterra"]
   },
   {
     "id": 910,
     "name": "Hwei",
     "herotype": "Mage",
     "resource": "Mana",
-    "rangetype": "Ranged",
+    "rangetype": ["Ranged"],
     "year": 2023,
-    "roles": [
-      "Mid",
-      "Sup"
-    ],
+    "roles": ["Mid", "Sup"],
     "adaptivetype": "Magic",
     "gender": "Male",
-    "regions": [
-      "Ionia"
-    ]
+    "regions": ["Ionia"]
   },
   {
     "id": 950,
     "name": "Naafiri",
     "herotype": "Assassin",
     "resource": "Mana",
-    "rangetype": "Melee",
+    "rangetype": ["Melee"],
     "year": 2023,
-    "roles": [
-      "Mid"
-    ],
+    "roles": ["Mid"],
     "adaptivetype": "Physical",
     "gender": "Female",
-    "regions": [
-      "Shurima"
-    ]
+    "regions": ["Shurima"]
   }
 ]

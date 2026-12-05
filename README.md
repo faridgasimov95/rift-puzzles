@@ -26,9 +26,9 @@ Built with Vite, React, TypeScript, Tailwind v4 and React Router v7.
 
 1. Copy the latest `Module:ChampionData/data` from the League of Legends Wiki into `src/data/raw/ChampionData.lua`.
 2. Run `src/scripts/extract_champions.py` to produce `src/data/processed/champions-incomplete.json`.
-3. Run `node src/scripts/merge-gender-regions.js` to combine it with the hand-kept `src/data/raw/champion-genders.json` and `src/data/raw/champion-regions.json`. It fails if any champion is missing a field.
+3. Run `node src/scripts/merge-gender-regions.js` to combine it with the hand-kept `src/data/raw/champion-genders.json`, `src/data/raw/champion-regions.json` and `src/data/raw/champion-rangetype.json`. It fails if any champion is missing a field.
 
-   If a new champion was released, the script will stop and name it. Add its id to both files (gender is `Male`, `Female` or `Other`; region is a list) and run it again.
+   If a new champion was released, the script will stop and name it. Add its id to both files (gender is `Male`, `Female` or `Other`; region and rangetype are lists) and run it again.
 
 4. Check that the output `src/data/processed/champions.json` has the right number of champions.
 

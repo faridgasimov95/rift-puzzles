@@ -146,12 +146,14 @@ for champ_name, champ_data in raw_champs.items():
     pos_list = raw_positions if isinstance(raw_positions, list) else ([raw_positions] if raw_positions else [])
     external_positions = [POSITION_MAP.get(p, p) for p in pos_list]
 
+    rangetype = [champ_data.get("rangetype")]
+
     entry = {
         "id": champ_id,
         "name": champ_name,
         "herotype": champ_data.get("herotype"),
         "resource": champ_data.get("resource"),
-        "rangetype": champ_data.get("rangetype"),
+        "rangetype": rangetype,
         "year": year,
         "roles": external_positions,
         "adaptivetype": champ_data.get("adaptivetype"),
