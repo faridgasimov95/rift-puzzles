@@ -151,11 +151,11 @@ for champ_name, champ_data in raw_champs.items():
     entry = {
         "id": champ_id,
         "name": champ_name,
-        "herotype": champ_data.get("herotype"),
+        "roles": champ_data.get("role"),
         "resource": champ_data.get("resource"),
         "rangetype": rangetype,
         "year": year,
-        "roles": external_positions,
+        "positions": external_positions,
         "adaptivetype": champ_data.get("adaptivetype"),
     }
     champs.append(entry)
