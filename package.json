@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "data": "node src/scripts/fetch-champions.js"
+    "data": "python3 ./src/scripts/extract_champions.py && node ./src/scripts/merge-gender-regions-rangetype.js && node ./src/scripts/extract-types.js"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",

@@ -25,12 +25,23 @@ Built with Vite, React, TypeScript, Tailwind v4 and React Router v7.
 ## Regenerating the champion data
 
 1. Copy the latest `Module:ChampionData/data` from the League of Legends Wiki into `src/data/raw/ChampionData.lua`.
-2. Run `src/scripts/extract_champions.py` to produce `src/data/processed/champions-incomplete.json`.
-3. Run `node src/scripts/merge-gender-regions.js` to combine it with the hand-kept `src/data/raw/champion-genders.json`, `src/data/raw/champion-regions.json` and `src/data/raw/champion-rangetype.json`. It fails if any champion is missing a field.
+2. Run `npm run data`. It runs three steps in order and stops at the first error:
+   1. `extract_champions.py` reads the Lua file and writes `src/data/processed/champions-incomplete.json`.
+   2. `merge-gender-regions-rangetype.js` combines that with the hand-kept files in `src/data/raw/` and writes `src/data/processed/champions.json`.
+   3. `extract-types.js` generates `src/types/champion-values.ts` from the merged data. Don't edit that file by hand.
+3. Check that `champions.json` has the right number of champions.
 
-   If a new champion was released, the script will stop and name it. Add its id to both files (gender is `Male`, `Female` or `Other`; region and rangetype are lists) and run it again.
+### Hand-kept files
 
-4. Check that the output `src/data/processed/champions.json` has the right number of champions.
+All three are keyed by champion id and are never overwritten by the scripts:
+
+- `champion-genders.json`: one value, `Male`, `Female` or `Other`.
+- `champion-regions.json`: a list of regions.
+- `champion-rangetype.json`: overrides only, for champions that are both `["Melee", "Ranged"]` (Elise, Nidalee, Jayce, Gnar). Everyone else keeps the wiki's single value.
+
+### When a new champion is released
+
+The merge fails and names the champion. Add its id to `champion-genders.json` and `champion-regions.json`, then run `npm run data` again. Add it to `champion-rangetype.json` only if it has both melee and ranged forms.
 
 ## Data sources
 
