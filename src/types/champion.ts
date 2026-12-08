@@ -20,3 +20,16 @@ export interface Champion {
   gender: Gender;
   regions: Region[];
 }
+
+export type CorrectnessDegree = "exact" | "partial" | "miss";
+
+export type GuessedChampionCorrectness = {
+  roles: CorrectnessDegree;
+  resource: CorrectnessDegree;
+  rangetype: CorrectnessDegree;
+  year: CorrectnessDegree;
+  positions: CorrectnessDegree;
+  adaptivetype: CorrectnessDegree;
+  gender: CorrectnessDegree;
+  regions: CorrectnessDegree;
+};
