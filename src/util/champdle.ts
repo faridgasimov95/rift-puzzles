@@ -1,17 +1,14 @@
-import type { Champion, GuessedChampionCorrectness } from "../types/champion";
-import {
-  areArraysEqual,
-  areArraysPartiallyEqual,
-  findChampionById,
-} from "./helpers";
+import type {
+  Champion,
+  GuessedChampionCorrectness,
+  YearCorrectness,
+} from "../types/champion";
+import { areArraysEqual, areArraysPartiallyEqual } from "./helpers";
 
-const compareResult = function (
-  correctId: number,
-  guessesId: number,
+export const compareChampions = function (
+  correct: Champion,
+  guessed: Champion,
 ): GuessedChampionCorrectness {
-  const correct: Champion = findChampionById(correctId)!;
-  const guessed: Champion = findChampionById(guessesId)!;
-
   const rolesCorrect = areArraysEqual(correct.roles, guessed.roles)
     ? "exact"
     : areArraysPartiallyEqual(correct.roles, guessed.roles)
@@ -27,7 +24,13 @@ const compareResult = function (
       ? "partial"
       : "miss";
 
-  const yearCorrect = correct.year === guessed.year ? "exact" : "miss";
+  const yearCorrect: YearCorrectness =
+    correct.year === guessed.year
+      ? { degree: "exact" }
+      : {
+          degree: "miss",
+          hint: correct.year > guessed.year ? "higher" : "lower",
+        };
 
   const positionsCorrect = areArraysEqual(correct.positions, guessed.positions)
     ? "exact"
