@@ -3,26 +3,21 @@ import type {
   GuessedChampionCorrectness,
   YearCorrectness,
 } from "../types/champion";
-import { areArraysEqual, areArraysPartiallyEqual } from "./helpers";
+import { getArraysEqualityDegree } from "./helpers";
 
 export const compareChampions = function (
   correct: Champion,
   guessed: Champion,
 ): GuessedChampionCorrectness {
-  const rolesCorrect = areArraysEqual(correct.roles, guessed.roles)
-    ? "exact"
-    : areArraysPartiallyEqual(correct.roles, guessed.roles)
-      ? "partial"
-      : "miss";
+  const rolesCorrect = getArraysEqualityDegree(correct.roles, guessed.roles);
 
   const resourceCorrect =
     correct.resource === guessed.resource ? "exact" : "miss";
 
-  const rangetypeCorrect = areArraysEqual(correct.rangetype, guessed.rangetype)
-    ? "exact"
-    : areArraysPartiallyEqual(correct.rangetype, guessed.rangetype)
-      ? "partial"
-      : "miss";
+  const rangetypeCorrect = getArraysEqualityDegree(
+    correct.rangetype,
+    guessed.rangetype,
+  );
 
   const yearCorrect: YearCorrectness =
     correct.year === guessed.year
@@ -32,22 +27,20 @@ export const compareChampions = function (
           hint: correct.year > guessed.year ? "higher" : "lower",
         };
 
-  const positionsCorrect = areArraysEqual(correct.positions, guessed.positions)
-    ? "exact"
-    : areArraysPartiallyEqual(correct.positions, guessed.positions)
-      ? "partial"
-      : "miss";
+  const positionsCorrect = getArraysEqualityDegree(
+    correct.positions,
+    guessed.positions,
+  );
 
   const adaptivetypeCorrect =
     correct.adaptivetype === guessed.adaptivetype ? "exact" : "miss";
 
   const genderCorrect = correct.gender === guessed.gender ? "exact" : "miss";
 
-  const regionsCorrect = areArraysEqual(correct.regions, guessed.regions)
-    ? "exact"
-    : areArraysPartiallyEqual(correct.regions, guessed.regions)
-      ? "partial"
-      : "miss";
+  const regionsCorrect = getArraysEqualityDegree(
+    correct.regions,
+    guessed.regions,
+  );
 
   return {
     roles: rolesCorrect,
