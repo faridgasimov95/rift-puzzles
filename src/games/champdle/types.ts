@@ -1,25 +1,4 @@
-import type {
-  AdaptiveType,
-  Gender,
-  Position,
-  RangeType,
-  Region,
-  Resource,
-  Role,
-} from "./champion-values";
-
-export interface Champion {
-  id: number;
-  name: string;
-  roles: Role[];
-  resource: Resource;
-  rangetype: RangeType[];
-  year: number;
-  positions: Position[];
-  adaptivetype: AdaptiveType;
-  gender: Gender;
-  regions: Region[];
-}
+import type { Level } from "./config";
 
 export type CorrectnessDegree = "exact" | "partial" | "miss";
 
@@ -45,3 +24,14 @@ export type GuessedChampionCorrectness = {
   gender: CorrectnessDegree;
   regions: CorrectnessDegree;
 };
+
+export type Run = {
+  level: Level;
+  answerId: number;
+  guessIds: number[];
+  livesLeft: number;
+  currentStreak: number;
+  recentAnswerIds: number[];
+};
+
+export type Status = "playing" | "won" | "lost";

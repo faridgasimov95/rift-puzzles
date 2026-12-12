@@ -1,9 +1,23 @@
+import { areArraysEqual, areArraysPartiallyEqual } from "../../shared/arrays";
+import type { Champion } from "../../shared/types/champion";
 import type {
-  Champion,
+  CorrectnessDegree,
   GuessedChampionCorrectness,
   YearCorrectness,
-} from "../types/champion";
-import { getArraysEqualityDegree } from "./helpers";
+} from "./types";
+
+export const getArraysEqualityDegree = <T>(
+  correct: readonly T[],
+  guessed: readonly T[],
+): CorrectnessDegree => {
+  const result = areArraysEqual(correct, guessed)
+    ? "exact"
+    : areArraysPartiallyEqual(correct, guessed)
+      ? "partial"
+      : "miss";
+
+  return result;
+};
 
 export const compareChampions = function (
   correct: Champion,

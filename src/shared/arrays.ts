@@ -1,0 +1,18 @@
+export const areArraysEqual = <T>(
+  a: readonly T[],
+  b: readonly T[],
+): boolean => {
+  if (a.length !== b.length) return false;
+
+  const sortedA = [...a].sort();
+  const sortedB = [...b].sort();
+
+  return sortedA.every((val, index) => val === sortedB[index]);
+};
+
+export const areArraysPartiallyEqual = <T>(
+  a: readonly T[],
+  b: readonly T[],
+): boolean => {
+  return a.some((val) => b.includes(val));
+};
