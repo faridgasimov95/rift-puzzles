@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "data": "python3 ./src/scripts/extract_champions.py && node ./src/scripts/merge-gender-regions-rangetype.js && node ./src/scripts/extract-types.js"
+    "data": "python3 ./src/scripts/extract_champions.py && node ./src/scripts/merge-gender-regions-rangetype.js && node ./src/scripts/extract-types.js",
+    "test": "vitest"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
@@ -24,6 +25,7 @@
     "@vitejs/plugin-react": "^6.1.2",
     "oxlint": "^1.89.0",
     "typescript": "~7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.3.5",
+    "vitest": "^5.1.2"
   }
 }
