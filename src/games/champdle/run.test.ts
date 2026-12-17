@@ -55,3 +55,29 @@ test("streak goes up by 1 next round after a win", () => {
   expect(nextRun.answerId).toBe(123);
   expect(nextRun.recentAnswerIds).toContain(123);
 });
+
+test("nextRound after a loss drops lives left by 1", () => {
+  const newRun = startRun("medium", 1111);
+  const lostRun = loseRound(newRun);
+  const nextRun = nextRound(lostRun, 123);
+
+  expect(nextRun.currentStreak).toBe(0);
+  expect(nextRun.guessIds).toEqual([]);
+  expect(nextRun.answerId).toBe(123);
+  expect(nextRun.recentAnswerIds).toContain(123);
+  expect(nextRun.livesLeft).toBe(1);
+});
+
+test("nextRound mid-round returns the run unchanged", () => {
+  const newRun = startRun("medium", 1111);
+  const sameRun = nextRound(newRun, 123);
+
+  expect(sameRun).toEqual(newRun);
+});
+
+test("addGuess after the round ended throws", () => {
+  const newRun = startRun("medium", 1111);
+  const wonRun = addGuess(newRun, 1111);
+
+  expect(() => addGuess(wonRun, 123)).toThrow();
+});
