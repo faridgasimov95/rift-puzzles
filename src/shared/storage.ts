@@ -9,7 +9,7 @@ export const readStoredData = function <T>(key: string): T | null {
   }
 };
 
-export const writeStoredData = function (key: string, value: string) {
+export const writeStoredData = function <T>(key: string, value: T) {
   localStorage.setItem(key, JSON.stringify(value));
 };
 
