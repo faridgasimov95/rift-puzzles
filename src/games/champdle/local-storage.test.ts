@@ -86,13 +86,13 @@ test("saving run twice overwrites", async () => {
   expect(await localChampdleStorage.loadRun()).toEqual(runSecond);
 });
 
-test("valid JSON with the wrong shape for run", async () => {
+test("valid JSON with the wrong shape gives null for the run", async () => {
   const wrongJSON = JSON.stringify({ foo: 1 });
   localStorage.setItem("rift-puzzles:champdle:run", wrongJSON);
   expect(await localChampdleStorage.loadRecords()).toEqual(emptyRecords);
 });
 
-test("valid JSON with the wrong shape for records", async () => {
+test("valid JSON with the wrong shape gives emptyRecords for the records", async () => {
   const wrongJSON = JSON.stringify({ foo: 1 });
   localStorage.setItem("rift-puzzles:champdle:records", wrongJSON);
   expect(await localChampdleStorage.loadRecords()).toEqual(emptyRecords);

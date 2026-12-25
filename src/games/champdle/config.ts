@@ -1,6 +1,7 @@
 export const RECENT_CHAMPION_WINDOW = 50;
 
 export type Level = "easy" | "medium" | "hard";
+
 export type Difficulty = {
   maxGuesses: number;
   lives: number;
