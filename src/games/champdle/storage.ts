@@ -5,6 +5,6 @@ export interface ChampdleStorage {
   loadRun: () => Promise<Run | null>;
   saveRun: (run: Run) => Promise<void>;
   clearRun: () => Promise<void>;
-  loadRecords: () => Promise<Records | null>;
+  loadRecords: () => Promise<Records>;
   saveRecords: (records: Records) => Promise<void>;
 }
