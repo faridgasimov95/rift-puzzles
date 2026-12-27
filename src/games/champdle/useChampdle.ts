@@ -1,7 +1,16 @@
 import { useEffect, useState } from "react";
 import { localChampdleStorage } from "./local-storage";
-import { emptyRecords } from "./records";
+import { emptyRecords, updateRecords } from "./records";
 import type { Run } from "./types";
+import type { Level } from "./config";
+import {
+  addGuess,
+  getNewChampionId,
+  getStatus,
+  isGameOver,
+  nextRound,
+  startRun,
+} from "./run";
 
 export const useChampdle = () => {
   const [loading, setLoading] = useState(true);
@@ -26,5 +35,39 @@ export const useChampdle = () => {
     };
   }, []);
 
-  return { loading, run, records };
+  const start = function (level: Level) {
+    const newRun = startRun(level, getNewChampionId([]));
+    setRun(newRun);
+    localChampdleStorage.saveRun(newRun);
+  };
+
+  const guess = function (guessId: number) {
+    if (run) {
+      const updatedRun = addGuess(run, guessId);
+      if (getStatus(updatedRun) === "won") {
+        const newStreak = updatedRun.currentStreak + 1;
+        const newRecords = updateRecords(records, run.level, newStreak);
+        if (newRecords !== records) {
+          setRecords(newRecords);
+          localChampdleStorage.saveRecords(newRecords);
+        }
+      }
+      setRun(updatedRun);
+      localChampdleStorage.saveRun(updatedRun);
+    }
+  };
+
+  const next = function () {
+    if (!run || getStatus(run) === "playing") return;
+    if (isGameOver(run)) {
+      localChampdleStorage.clearRun();
+      setRun(null);
+      return;
+    }
+    const nextRun = nextRound(run, getNewChampionId(run.recentAnswerIds));
+    setRun(nextRun);
+    localChampdleStorage.saveRun(nextRun);
+  };
+
+  return { loading, run, records, start, guess, next };
 };
