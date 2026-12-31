@@ -1,4 +1,4 @@
-import type { Level } from "./config";
+import type { Level } from "../../shared/types/config";
 
 export type Records = Record<Level, number>;
 

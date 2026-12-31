@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { localChampdleStorage } from "./local-storage";
 import { emptyRecords, updateRecords } from "./records";
 import type { Run } from "./types";
-import type { Level } from "./config";
+
 import {
   addGuess,
   getNewChampionId,
@@ -11,6 +11,7 @@ import {
   nextRound,
   startRun,
 } from "./run";
+import type { Level } from "../../shared/types/config";
 
 export const useChampdle = () => {
   const [loading, setLoading] = useState(true);

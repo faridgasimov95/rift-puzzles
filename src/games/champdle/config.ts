@@ -1,6 +1,6 @@
-export const RECENT_CHAMPION_WINDOW = 50;
+import type { Level } from "../../shared/types/config";
 
-export type Level = "easy" | "medium" | "hard";
+export const RECENT_CHAMPION_WINDOW = 50;
 
 export type Difficulty = {
   maxGuesses: number;

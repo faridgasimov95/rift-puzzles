@@ -1,5 +1,6 @@
 import { championIds } from "../../shared/champion";
-import { difficulties, RECENT_CHAMPION_WINDOW, type Level } from "./config";
+import type { Level } from "../../shared/types/config";
+import { difficulties, RECENT_CHAMPION_WINDOW } from "./config";
 import type { Run, Status } from "./types";
 
 export const getStatus = function (run: Run): Status {
