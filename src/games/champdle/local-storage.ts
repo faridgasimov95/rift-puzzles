@@ -3,7 +3,8 @@ import {
   removeStoredData,
   writeStoredData,
 } from "../../shared/storage";
-import type { Level } from "./config";
+import type { Level } from "../../shared/types/config";
+
 import { emptyRecords, type Records } from "./records";
 import type { ChampdleStorage } from "./storage";
 import type { Run } from "./types";

@@ -1,4 +1,6 @@
+import { findChampionById } from "../../shared/champion";
 import { difficulties } from "./config";
+import GuessInput from "./GuessInput";
 import { getStatus, isGameOver } from "./run";
 import type { Run } from "./types";
 
@@ -36,16 +38,24 @@ export default function ChampdleGame({ run, guess, next }: ChampdleGameProps) {
       </header>
 
       {!isPlaying && (
-        <div className="flex items-center justify-between gap-4 border p-3">
+        <div
+          className="flex items-center justify-between gap-4 border p-3"
+          aria-live="polite"
+        >
           <span>{gameOver ? "Run finished" : "Round complete"}</span>
+          <span>Answer: {findChampionById(run.answerId)?.name}</span>
           <button type="button" onClick={next}>
-            {gameOver ? "Game over" : "Next round"}
+            {gameOver ? "Back to menu" : "Next round"}
           </button>
         </div>
       )}
 
       <div className="flex flex-col gap-3">
-        <div data-slot="guess-input" />
+        <GuessInput
+          guessedIds={run.guessIds}
+          onGuess={guess}
+          disabled={!isPlaying}
+        />
         <div data-slot="guesses-table" />
       </div>
     </section>
